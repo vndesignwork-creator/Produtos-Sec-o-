@@ -4,7 +4,7 @@
 
 - a descrição curta deixa de ser só "Cureta Dermatologica KAI 4mm" e passa a ter a lista de características;
 - a fotografia passa a ser a oficial da KAI Medical;
-- por baixo da ficha aparecem as secções Características, Pensada ao pormenor, Utilização, Especificações e Outros tamanhos (3, 5 e 7 mm).
+- por baixo da ficha aparecem as secções Características, Pensada ao pormenor, Especificações e Outros tamanhos (3, 5 e 7 mm).
 
 O botão "Voltar atrás" fica escondido, tal como na Endosampler.
 
@@ -15,14 +15,12 @@ O botão "Voltar atrás" fica escondido, tal como na Endosampler.
 | `cureta-kai-4mm.php` | `public_html/cureta-kai-4mm.php` |
 | `images/products/kai-cureta-anel.webp` | `public_html/images/products/` |
 | `images/products/kai-cureta-saquetas.webp` | `public_html/images/products/` |
-| `images/products/kai-cureta-uso-02.webp` | `public_html/images/products/` |
-| `images/products/kai-cureta-uso-05.webp` | `public_html/images/products/` |
 
 A pasta `images/products` já deve existir no servidor, porque foi criada para a Endosampler.
 
 1. Entre no **cPanel** e abra o **Gestor de Ficheiros** (File Manager).
 2. Em `public_html`, clique em **Carregar** (Upload) e envie o `cureta-kai-4mm.php`.
-3. Entre em `images/products` e carregue as 4 imagens.
+3. Entre em `images/products` e carregue as 2 imagens.
 4. Abra https://www.speculum.pt/cureta-kai-4mm.php no navegador. Deve ver a ficha com as secções novas por baixo. Nesta fase, a ficha antiga continua igual para toda a gente.
 
 ## Fazer a ficha antiga abrir a página nova (redirecionamento)
@@ -49,12 +47,11 @@ RewriteRule ^pt/produtos/[^/]+/51820-[^/]*/?$ /cureta-kai-4mm.php [R=302,L]
 
 - A ficha mostra a descrição nova, com a lista de pontos, e a foto da lâmina em anel.
 - **Peça mais informações**, o login e **Ir para o carrinho** funcionam como antes. O botão "Voltar atrás" já não aparece.
-- Por baixo aparecem Características, o painel escuro Pensada ao pormenor, Utilização, Especificações e Outros tamanhos.
+- Por baixo aparecem Características, o painel escuro Pensada ao pormenor, Especificações e Outros tamanhos.
 - Os cartões dos outros tamanhos abrem as fichas de 3, 5 e 7 mm, e o endereço muda na barra.
 - Se a ficha da loja não carregar, aparece um aviso com um link para a página original, e as secções novas continuam visíveis.
 
 ## Limitações a saber
 
 - **Google:** tal como na Endosampler, o texto novo é acrescentado no navegador do visitante, dentro de uma moldura. O Google pode continuar a indexar sobretudo o texto antigo da ficha.
-- **Fotografias de utilização:** são da KAI Medical e mostram lesões nos pés. Se preferir não as ter, apague o bloco `kc-use-photo` no `cureta-kai-4mm.php`.
 - **Outros tamanhos:** os textos estão no `cureta-kai-4mm.php`. Para fazer o mesmo nas fichas de 3, 5 e 7 mm, basta copiar o ficheiro e mudar o número do produto, o endereço, o diâmetro e a referência.

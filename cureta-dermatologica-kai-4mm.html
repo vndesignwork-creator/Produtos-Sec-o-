@@ -1535,22 +1535,13 @@
     #root .kc-hero h1 { font-size: clamp(44px, 5.6vw, 76px) !important; }
     #root .kc-hero .es-hero-main img { height: 150px; object-fit: contain; }
     #root .kc-photo img { aspect-ratio: 1 / 1; }
-    .kc-use-grid { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 19px; margin-top: 36px; align-items: stretch; }
-    .kc-use-list { margin: 0; padding: 24px 28px; list-style: none; border: 1px solid var(--line); border-radius: 18px; background: #ffffff; box-shadow: var(--shadow); }
-    .kc-use-list li { position: relative; padding: 10px 0 10px 22px; border-top: 1px solid var(--line); color: var(--text); font-size: 15px; line-height: 1.5; }
-    .kc-use-list li:first-child { border-top: 0; }
-    .kc-use-list li::before { content: ""; position: absolute; left: 0; top: 17px; width: 9px; height: 9px; border-radius: 50%; background: var(--blue2); }
-    .kc-use-photo { margin: 0; overflow: hidden; border-radius: 18px; box-shadow: var(--shadow); }
-    #root .kc-use-photo img { display: block; width: 100%; height: 100%; object-fit: cover; padding: 0; border-radius: 0; box-shadow: none; }
-    .kc-use-caption { margin-top: 12px; }
     .kc-pack { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 16px; margin: 0; }
     #root .kc-pack img { width: 100%; height: 100%; min-height: 200px; object-fit: contain; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: transparent; }
     .kc-pack span { display: block; color: #087fa8; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
     .kc-pack strong { display: block; margin-top: 6px; font-family: "Montserrat", sans-serif; font-size: 16px; color: var(--text); }
     .kc-pack em { display: block; margin-top: 6px; color: var(--muted); font-style: normal; font-size: 13px; }
-    @media (max-width: 1100px) { .kc-use-grid { grid-template-columns: 1fr 1fr; } .kc-use-list { grid-column: 1 / -1; } }
     @media (max-width: 620px) { #root .kc-hero h1 { font-size: 40px !important; } }
-    @media (max-width: 480px) { .kc-use-grid { grid-template-columns: 1fr; } #root .kc-hero .es-hero-main img { height: 90px; } }
+    @media (max-width: 480px) { #root .kc-hero .es-hero-main img { height: 90px; } }
   </style>
 </head>
 
@@ -1855,7 +1846,6 @@
         <a href="#kcHero">Visão Geral</a>
         <a href="#kcCaracteristicas">Características</a>
         <a href="#kcDesenho">Desenho</a>
-        <a href="#kcUtilizacao">Utilização</a>
         <a href="#kcEspecificacoes">Especificações</a>
         <a href="#kcRelacionados">Outros tamanhos</a>
       </div>
@@ -2008,39 +1998,6 @@
               <p class="r20-software-summary">20 curetas por caixa, cada uma na sua saqueta, com código de barras GS1-128 para a rastreabilidade.</p>
             </article>
           </div>
-        </div>
-      </section>
-
-      <!-- UTILIZAÇÃO -->
-      <section id="kcUtilizacao" class="r20-section">
-        <div class="r20-container">
-          <div class="r20-reveal">
-            <span class="r20-kicker">Utilização</span>
-            <h2 class="r20-title">Tratamento de lesões cutâneas e biópsia de pele.</h2>
-            <p class="r20-lead">
-              A cureta serve para retirar tecido mole da zona afetada. Segundo a KAI Medical e o
-              distribuidor europeu pfm medical, as indicações incluem:
-            </p>
-          </div>
-
-          <div class="kc-use-grid r20-reveal">
-            <ul class="kc-use-list">
-              <li>Queratose seborreica</li>
-              <li>Calos e calosidades (clavus e tiloma)</li>
-              <li>Verrugas, incluindo verrugas plantares</li>
-              <li>Onicomicose (tinea unguium)</li>
-              <li>Carcinoma basocelular</li>
-              <li>Outras neoplasias cutâneas benignas</li>
-              <li>Biópsia de pele</li>
-            </ul>
-            <figure class="kc-use-photo">
-              <img src="images/products/kai-cureta-uso-02.webp" alt="Exemplo de curetagem num dedo do pé com a cureta KAI" width="900" height="759" loading="lazy">
-            </figure>
-            <figure class="kc-use-photo">
-              <img src="images/products/kai-cureta-uso-05.webp" alt="Exemplo de curetagem no pé com a cureta KAI" width="900" height="759" loading="lazy">
-            </figure>
-          </div>
-          <p class="nt-caption kc-use-caption">Exemplos de utilização: fotografias da KAI Medical.</p>
         </div>
       </section>
 
@@ -2646,8 +2603,7 @@
      (corte de um só lado, carcinoma basocelular, verrugas e neoplasias benignas). Ficha speculum.pt GM0022604.
      Não encontrado em fontes oficiais: comprimento, material do cabo, informação sobre látex. -->
 <!-- Imagens (images/products/, todas da página oficial KAI Medical MK404): kai-cureta-inteira (kv_pc.jpg, recortada),
-     kai-cureta-anel (product_01), kai-cureta-caixa (product_02), kai-cureta-saquetas (product_03),
-     kai-cureta-uso-02 e kai-cureta-uso-05 (example_02/05). Os outros tamanhos usam as imagens da loja speculum.pt. -->
+     kai-cureta-anel (product_01), kai-cureta-caixa (product_02), kai-cureta-saquetas (product_03). Os outros tamanhos usam as imagens da loja speculum.pt. -->
 
 </body>
 </html>

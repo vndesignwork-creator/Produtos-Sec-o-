@@ -89,7 +89,7 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
       '#es-extra h2,#es-extra h3,#es-extra h4,#es-extra p,#es-extra figure{margin:0;padding:0;text-transform:none;letter-spacing:normal}',
       '#es-extra .es-sec{padding:64px 0}',
       '#es-extra .es-sec+.es-sec{border-top:0}',
-      '#es-extra .es-soft{background:#fff;border:1px solid var(--es-line);border-radius:24px;padding:56px 40px;margin:0 0 8px}',
+      '#es-extra .es-soft{background:#fff;border:1px solid var(--es-line);border-radius:24px;padding:56px 40px;margin:28px 0 8px}',
       '#es-extra .es-dark{background:radial-gradient(circle at 50% -10%,rgba(0,144,190,.14),transparent 40%),#020817;color:#fff;border-radius:24px;padding:56px 40px;',
       '  --nt-i-d:#12dcff;--nt-i-l:#fff;--nt-i-w:#101c30}',
       '#es-extra .es-kicker{display:inline-flex;align-items:center;gap:9px;margin-bottom:14px;color:#087fa8;font-family:Montserrat,sans-serif;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}',
@@ -140,13 +140,6 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
       '.kc-wrap{clear:both;background:#f5f5f7;padding:8px 18px 40px}',
       '.kc-wrap .main-inner{max-width:1175px;margin:0 auto}',
       '#es-extra .es-soft .es-title,#es-extra .es-sec .es-title{color:var(--es-text)}',
-      '#es-extra .kc-use{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:19px;margin-top:30px;align-items:stretch}',
-      '#es-extra .kc-use-list{margin:0;padding:22px 26px;list-style:none;border:1px solid var(--es-line);border-radius:18px;background:#fff;box-shadow:var(--es-shadow)}',
-      '#es-extra .kc-use-list li{position:relative;margin:0;padding:9px 0 9px 22px;border-top:1px solid var(--es-line);color:var(--es-text);font-size:15px;line-height:1.5;list-style:none;background:none}',
-      '#es-extra .kc-use-list li:first-child{border-top:0}',
-      '#es-extra .kc-use-list li:before{content:"";position:absolute;left:0;top:16px;width:9px;height:9px;border-radius:50%;background:#008cc2}',
-      '#es-extra .kc-use-photo{margin:0;overflow:hidden;border-radius:18px;box-shadow:var(--es-shadow)}',
-      '#es-extra .kc-use-photo img{display:block;width:100%;height:100%;object-fit:cover}',
       '#es-extra .kc-pack{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:16px;margin:0}',
       '#es-extra .kc-pack img{width:100%;height:100%;min-height:200px;object-fit:contain}',
       '#es-extra .kc-pack span{display:block;color:#087fa8;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}',
@@ -160,8 +153,8 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
       '#es-extra .kc-rel-card strong{padding:0 20px;font-family:Montserrat,sans-serif;font-size:17px;color:var(--es-text)}',
       '#es-extra .kc-rel-card small{padding:0 20px;color:var(--es-muted);font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}',
       '#es-extra .kc-rel-card em{padding:8px 20px 0;color:#005a85;font-style:normal;font-size:13px;font-weight:700}',
-      '@media (max-width:991px){#es-extra .kc-use{grid-template-columns:1fr 1fr}#es-extra .kc-use-list{grid-column:1/-1}#es-extra .kc-rel{grid-template-columns:1fr 1fr}}',
-      '@media (max-width:620px){#es-extra .kc-use,#es-extra .kc-rel{grid-template-columns:1fr}}',
+      '@media (max-width:991px){#es-extra .kc-rel{grid-template-columns:1fr 1fr}}',
+      '@media (max-width:620px){#es-extra .kc-rel{grid-template-columns:1fr}}',
       '[data-es-desc]{font-family:"Plus Jakarta Sans",Arial,sans-serif;color:#173043;font-size:15px;line-height:1.7;margin:14px 0}',
       '[data-es-desc] p,[data-es-desc] li,[data-es-desc] strong{color:#173043}',
       '[data-es-desc] p{margin:0 0 12px;font-size:15px}',
@@ -293,26 +286,6 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
             <article class="es-card">${ico('kc-i-gamma')}<h3>Esterilizada por raios gama</h3><p>Esterilização por radiação gama e prazo de validade de 5 anos. É um dispositivo de classe IIa, com marcação CE.</p></article>
             <article class="es-card">${ico('kc-i-box')}<h3>Caixa dispensadora</h3><p>20 curetas por caixa, cada uma na sua saqueta, com código de barras GS1-128 para a rastreabilidade.</p></article>
           </div>
-        </section>
-
-        <section class="es-sec" aria-labelledby="kc-utilizacao">
-          <span class="es-kicker">Utilização</span>
-          <h2 class="es-title" id="kc-utilizacao">Tratamento de lesões cutâneas e biópsia de pele.</h2>
-          <p class="es-lead">A cureta serve para retirar tecido mole da zona afetada. Segundo a KAI Medical e o distribuidor europeu pfm medical, as indicações incluem:</p>
-          <div class="kc-use">
-            <ul class="kc-use-list">
-              <li>Queratose seborreica</li>
-              <li>Calos e calosidades (clavus e tiloma)</li>
-              <li>Verrugas, incluindo verrugas plantares</li>
-              <li>Onicomicose (tinea unguium)</li>
-              <li>Carcinoma basocelular</li>
-              <li>Outras neoplasias cutâneas benignas</li>
-              <li>Biópsia de pele</li>
-            </ul>
-            <figure class="kc-use-photo"><img src="${IMG}kai-cureta-uso-02.webp" alt="Exemplo de curetagem num dedo do pé com a cureta KAI" width="900" height="759" loading="lazy"></figure>
-            <figure class="kc-use-photo"><img src="${IMG}kai-cureta-uso-05.webp" alt="Exemplo de curetagem no pé com a cureta KAI" width="900" height="759" loading="lazy"></figure>
-          </div>
-          <p class="es-caption">Exemplos de utilização: fotografias da KAI Medical.</p>
         </section>
 
         <section class="es-soft" aria-labelledby="kc-especificacoes">
