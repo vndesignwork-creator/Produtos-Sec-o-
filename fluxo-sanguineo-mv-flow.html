@@ -822,6 +822,13 @@
     }
     .mf-apps { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 40px; }
     .mf-photo { min-height: 0; }
+    /* imagem do R20: corta a barra do vídeo na parte de baixo */
+    #root .mf-crop img { aspect-ratio: 900 / 505; object-fit: cover; object-position: center top; }
+    .mf-app-media { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 28px; }
+    .mf-app-media figure { margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: #ffffff; box-shadow: var(--shadow); }
+    #root .mf-app-media img { display: block; width: 100%; aspect-ratio: 1.62 / 1; object-fit: cover; padding: 0; border-radius: 0; box-shadow: none; background: #02050a; }
+    .mf-app-media figcaption { padding: 14px 18px 16px; color: #4c6371; font-size: 14px; line-height: 1.6; }
+    .mf-app-media figcaption strong { color: #00527f; font-family: "Montserrat", sans-serif; }
     #root .mf-photo img { display: block; width: 100%; height: auto; min-height: 0; padding: 0; border-radius: 0; box-shadow: none; }
     .mf-cardio-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 48px; }
     .mf-cardio {
@@ -853,7 +860,7 @@
       .mf-hero .r20-hero-inner { padding: calc(53vw - 20px) 0 64px; }
     }
     @media (max-width: 560px) {
-      .mf-apps, .mf-cardio-grid { grid-template-columns: 1fr; }
+      .mf-apps, .mf-cardio-grid, .mf-app-media { grid-template-columns: 1fr; }
     }
 
     /* Rodapé da mainpage-test.html. A mainpage-test tem um reset global (margens a zero,
@@ -1635,19 +1642,20 @@
             <figure class="r20-image-card" style="margin:0">
               <img
                 src="images/ecografos/hera-z20/samsung-hera-z20-tecnologia.jpg"
-                alt="Imagem ecográfica com MV-Flow™: vasos fetais finos a azul sobre a imagem a escala de cinzentos"
+                alt="Imagem ecográfica do HERA Z20 com MV-Flow™: vasos da cabeça fetal a azul sobre a imagem em escala de cinzentos"
                 width="1204" height="640"
               >
             </figure>
-            <p class="nt-caption">MV-Flow™: os vasos de fluxo lento aparecem com cor e definição, sem o ruído do Doppler convencional.</p>
+            <p class="nt-caption">MV-Flow™ no HERA Z20: os vasos de fluxo lento da cabeça fetal aparecem com cor e definição.</p>
 
-            <figure class="r20-image-card" style="margin:0">
+            <figure class="r20-image-card mf-crop" style="margin:0">
               <img
-                src="images/ecografos/v7/samsung-v7-mv-flow.jpg"
-                alt="Ecografia no terceiro trimestre no Samsung V7 com MV-Flow™, a mostrar a rede microvascular"
-                width="536" height="286" loading="lazy"
+                src="images/ecografos/r20/samsung-r20-mv-flow-rim.jpg"
+                alt="Rim com MV-Flow™ no Samsung R20: a rede de vasos do parênquima renal a azul"
+                width="900" height="567" loading="lazy"
               >
             </figure>
+            <p class="nt-caption">MV-Flow™ no R20: a microvascularização do rim, dos vasos maiores até à periferia do córtex.</p>
           </div>
         </div>
       </section>
@@ -1666,7 +1674,7 @@
           <div class="nt-benefit-grid">
             <article class="r20-software-card r20-reveal">
               <div class="r20-software-image">
-                <img src="images/ecografos/v7/samsung-v7-mv-flow.jpg" alt="MV-Flow™ no Samsung V7" width="536" height="286" loading="lazy">
+                <img src="images/ecografos/v7/samsung-v7-mv-flow.jpg" alt="MV-Flow™ no Samsung V7, numa ecografia às 31 semanas" width="536" height="286" loading="lazy">
               </div>
               <h3>MV-Flow™</h3>
               <p class="r20-software-summary">
@@ -1706,9 +1714,8 @@
           <div class="r20-reveal">
             <h2 class="r20-title">Onde faz a diferença.</h2>
             <p class="r20-lead">
-              O MV-Flow™ tem aplicação em várias situações clínicas. Assume grande importância na
-              avaliação do cérebro fetal, na patologia renal e hepática e em inflamações que antes
-              ficavam subdiagnosticadas.
+              O MV-Flow™ tem aplicação em várias situações clínicas: no cérebro fetal, na patologia
+              renal e hepática, na mama e na avaliação de processos inflamatórios.
             </p>
           </div>
 
@@ -1739,8 +1746,19 @@
                 <svg aria-hidden="true"><use href="#mf-i-flame"/></svg>
               </div>
               <h3>Inflamação</h3>
-              <p>Ajuda a reconhecer inflamações que antes ficavam subdiagnosticadas.</p>
+              <p>Mostra o aumento da vascularização em tecidos com processos inflamatórios.</p>
             </div>
+          </div>
+
+          <div class="mf-app-media r20-reveal">
+            <figure>
+              <img src="images/ecografos/v5/samsung-v5-mv-flow.jpg" alt="Rim com MV-Flow™ no Samsung V5: vasos do parênquima renal a laranja" width="720" height="415" loading="lazy">
+              <figcaption><strong>Rim</strong> · MV-Flow™ no Samsung V5: os vasos do parênquima renal até à periferia.</figcaption>
+            </figure>
+            <figure>
+              <img src="images/ecografos/r20/samsung-r20-mv-flow-mama.jpg" alt="Lesão mamária com MV-Flow™ no Samsung R20: vascularização a vermelho e laranja" width="900" height="567" loading="lazy">
+              <figcaption><strong>Mama</strong> · MV-Flow™ no Samsung R20: a vascularização de uma lesão mamária.</figcaption>
+            </figure>
           </div>
         </div>
       </section>
@@ -1820,13 +1838,16 @@
             <h3>Disponível nos ecógrafos Samsung</h3>
             <p>
               O MV-Flow™, o LumiFlow™, o S-Flow™ e as ferramentas cardíacas existem em vários
-              sistemas Samsung. A disponibilidade depende do modelo e das opções contratadas.
+              sistemas Samsung. No HERA Z20 existe também o MV-Flow™ Max, com mais sensibilidade.
+              A disponibilidade depende do modelo e das opções contratadas.
             </p>
             <div class="nt-systems">
-              <a href="samsung-v7.html">Samsung V7</a>
-              <a href="samsung-v8.html">Samsung V8</a>
               <a href="samsung-hera-z20.html">Samsung HERA Z20</a>
+              <a href="samsung-v8.html">Samsung V8</a>
+              <a href="samsung-v7.html">Samsung V7</a>
+              <a href="samsung-v6.html">Samsung V6</a>
               <a href="samsung-v5.html">Samsung V5</a>
+              <a href="samsung-r20.html">Samsung R20</a>
               <a href="samsung-q10-evo.html">Samsung Q10 EVO</a>
               <a href="samsung-cv.html">Gama CV (cardiologia)</a>
               <a href="ecografos.html">Todos os ecógrafos</a>
