@@ -174,6 +174,8 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
       '#es-extra .es-model em{display:block;margin-top:12px;color:#005a85;font-style:normal;font-size:13px;font-weight:700}',
       '#es-extra .sd-nota{max-width:820px;margin-top:20px;color:var(--es-muted);font-size:13px;line-height:1.6}',
       '#es-extra .sd-doc{align-self:start;grid-template-rows:auto auto}',
+      '#es-extra .sd-side{display:grid;grid-template-rows:auto minmax(0,1fr);gap:19px}',
+      '#es-extra .sd-probe img{min-height:180px;max-height:300px}',
       '#es-extra .sd-doc img{height:auto;min-height:0;object-fit:contain}',
       '#es-extra .sd-photo img{max-width:300px;margin:0 auto}',
       '#es-extra .kc-rel-img{position:relative;overflow:hidden}',
@@ -281,10 +283,10 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
             <div>
               <span class="es-kicker">Características</span>
               <h2 class="es-title" id="sd-caracteristicas">Ouvir o coração do bebé, e ver o número.</h2>
-              <p class="es-lead">O SD3 foi feito para a auscultação intermitente dos batimentos cardíacos fetais nas consultas de vigilância da gravidez. Enquanto o som sai pelo altifalante, o ecrã mostra a frequência cardíaca fetal.</p>
+              <p class="es-lead">O SD3 foi feito para a auscultação intermitente dos batimentos cardíacos fetais e para a deteção de rotina da frequência cardíaca fetal. Enquanto o som sai pelo altifalante, o ecrã mostra a frequência cardíaca fetal.</p>
               <div class="es-feats">
                 <div class="es-feat">${ico('sd-i-fhr')}<div><h3>FCF em tempo real</h3><p>Mede de 50 a 240 bpm, com resolução de 1 bpm e exatidão de ±2 bpm, em modo Doppler de onda contínua.</p></div></div>
-                <div class="es-feat">${ico('sd-i-pocket')}<div><h3>Ecrã OLED, numa só mão</h3><p>Ecrã OLED de 0,96 polegadas, a duas cores. O aparelho mede 168 × 67 × 31 mm e pesa cerca de 350 g com as pilhas.</p></div></div>
+                <div class="es-feat">${ico('sd-i-pocket')}<div><h3>Ecrã OLED, numa só mão</h3><p>Ecrã OLED de 0,96 polegadas, a duas cores. O aparelho mede 168 × 31 × 67 mm e pesa cerca de 350 g com as pilhas.</p></div></div>
                 <div class="es-feat">${ico('sd-i-speaker')}<div><h3>Altifalante integrado</h3><p>Os batimentos ouvem-se no altifalante de 2 W, com volume ajustável.</p></div></div>
                 <div class="es-feat">${ico('sd-i-probe')}<div><h3>Sondas de 2 ou 3 MHz</h3><p>Sondas obstétricas plug-and-play, com cabo de 2 m. A de 2 MHz chega mais fundo, para a gravidez mais avançada. A de 3 MHz pode detetar o coração fetal logo às 9 semanas.</p></div></div>
               </div>
@@ -325,7 +327,7 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
               <h3>Ficha do produto</h3>
               <table><tbody>
                 <tr><th scope="row">Referência Speculum</th><td>ED0000SD3</td></tr>
-                <tr><th scope="row">Fabricante</th><td>EDAN Instruments, China</td></tr>
+                <tr><th scope="row">Fabricante</th><td>EDAN Instruments, Inc., Shenzhen, China</td></tr>
                 <tr><th scope="row">Ecrã</th><td>OLED de 0,96 polegadas, duas cores</td></tr>
                 <tr><th scope="row">Modo Doppler</th><td>Onda contínua (CW)</td></tr>
                 <tr><th scope="row">Frequência das sondas</th><td>2 MHz ou 3 MHz (±10%)</td></tr>
@@ -335,7 +337,7 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
                 <tr><th scope="row">Saída de áudio</th><td>2 W</td></tr>
                 <tr><th scope="row">Alimentação</th><td>3 pilhas AA alcalinas (LR6) ou recarregáveis NiMH<small>≥ 10 horas de funcionamento normal</small></td></tr>
                 <tr><th scope="row">Desligar automático</th><td>1 minuto sem sinal nem uso, ou ao trocar de sonda</td></tr>
-                <tr><th scope="row">Dimensões</th><td>168 × 67 × 31 mm</td></tr>
+                <tr><th scope="row">Dimensões</th><td>168 × 31 × 67 mm<small>Profundidade × largura × altura</small></td></tr>
                 <tr><th scope="row">Peso</th><td>Cerca de 350 g, com as pilhas</td></tr>
                 <tr><th scope="row">Sonda obstétrica</th><td>39 × 140 mm, menos de 100 g, cabo de 2 m</td></tr>
                 <tr><th scope="row">Proteção contra a água</th><td>Sondas IPX8<small>Unidade principal sem proteção contra líquidos</small></td></tr>
@@ -344,10 +346,13 @@ function e($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }
                 <tr><th scope="row">Funcionamento</th><td>+5 a +40 °C, humidade de 25% a 80%</td></tr>
               </tbody></table>
             </div>
-            <a class="es-doc sd-doc" href="${LOJA}files/files/pdfs/ED0000SD3%20%20%20%20%20%20%20%20%20.pdf" target="_blank" rel="noopener">
+            <div class="sd-side">
+              <a class="es-doc sd-doc" href="${LOJA}files/files/pdfs/ED0000SD3%20%20%20%20%20%20%20%20%20.pdf" target="_blank" rel="noopener">
               <img src="${IMG}sd3-ficha.webp" alt="" width="900" height="636" loading="lazy">
               <div><span>Ficha técnica · PDF</span><strong>Doppler EDAN SD3, SD3 Plus e SD3 Pro</strong><em>Abrir a ficha da Speculum →</em></div>
             </a>
+              <figure class="es-spec kc-pack sd-probe"><img src="${IMG}sd3-sonda.webp" alt="Sonda obstétrica do Doppler EDAN SD3, arrumada no topo do aparelho" width="470" height="300" loading="lazy"><figcaption><span>Sonda obstétrica</span><strong>2 ou 3 MHz, à prova de água (IPX8)</strong><em>39 × 140 mm, menos de 100 g, cabo de 2 m.</em></figcaption></figure>
+            </div>
           </div>
         </section>
 

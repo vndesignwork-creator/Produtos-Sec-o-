@@ -1570,6 +1570,9 @@
     .sd-doc strong { display: block; margin-top: 6px; font-family: "Montserrat", sans-serif; font-size: 16px; color: var(--text); }
     .sd-doc em { display: block; margin-top: 8px; color: #005a85; font-style: normal; font-size: 13px; font-weight: 700; }
     .sd-doc { align-self: start; grid-template-rows: auto auto; }
+    .sd-side { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 19px; }
+    .sd-probe { padding: 26px 28px; border-radius: 18px; box-shadow: var(--shadow); }
+    #root .sd-probe img { min-height: 180px; max-height: 300px; }
     #root .sd-doc img { height: auto; min-height: 0; object-fit: contain; }
     #root .sd-spec td small { display: block; margin-top: 2px; color: var(--muted); font-size: 12px; }
     @media (max-width: 991px) { .sd-model-grid { grid-template-columns: 1fr 1fr; } }
@@ -2021,8 +2024,8 @@
             <h2 class="r20-title">Ouvir o coração do bebé, e ver o número.</h2>
 
             <p class="r20-lead">
-              O SD3 foi feito para a auscultação intermitente dos batimentos cardíacos fetais nas
-              consultas de vigilância da gravidez. Enquanto o som sai pelo altifalante, o ecrã mostra
+              O SD3 foi feito para a auscultação intermitente dos batimentos cardíacos fetais e para a
+              deteção de rotina da frequência cardíaca fetal. Enquanto o som sai pelo altifalante, o ecrã mostra
               a frequência cardíaca fetal.
             </p>
 
@@ -2039,7 +2042,7 @@
                 <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#sd-i-pocket"/></svg></div>
                 <div>
                   <h3>Ecrã OLED, numa só mão</h3>
-                  <p>Ecrã OLED de 0,96 polegadas, a duas cores. O aparelho mede 168 × 67 × 31 mm e pesa cerca de 350 g com as pilhas.</p>
+                  <p>Ecrã OLED de 0,96 polegadas, a duas cores. O aparelho mede 168 × 31 × 67 mm e pesa cerca de 350 g com as pilhas.</p>
                 </div>
               </div>
 
@@ -2157,7 +2160,7 @@
               <table>
                 <tbody>
                   <tr><th scope="row">Referência Speculum</th><td>ED0000SD3</td></tr>
-                  <tr><th scope="row">Fabricante</th><td>EDAN Instruments, China</td></tr>
+                  <tr><th scope="row">Fabricante</th><td>EDAN Instruments, Inc., Shenzhen, China</td></tr>
                   <tr><th scope="row">Ecrã</th><td>OLED de 0,96 polegadas, duas cores</td></tr>
                   <tr><th scope="row">Modo Doppler</th><td>Onda contínua (CW)</td></tr>
                   <tr><th scope="row">Frequência das sondas</th><td>2 MHz ou 3 MHz (±10%)</td></tr>
@@ -2167,7 +2170,7 @@
                   <tr><th scope="row">Saída de áudio</th><td>2 W</td></tr>
                   <tr><th scope="row">Alimentação</th><td>3 pilhas AA alcalinas (LR6) ou recarregáveis NiMH<small>≥ 10 horas de funcionamento normal</small></td></tr>
                   <tr><th scope="row">Desligar automático</th><td>1 minuto sem sinal nem uso, ou ao trocar de sonda</td></tr>
-                  <tr><th scope="row">Dimensões</th><td>168 × 67 × 31 mm</td></tr>
+                  <tr><th scope="row">Dimensões</th><td>168 × 31 × 67 mm<small>Profundidade × largura × altura</small></td></tr>
                   <tr><th scope="row">Peso</th><td>Cerca de 350 g, com as pilhas</td></tr>
                   <tr><th scope="row">Sonda obstétrica</th><td>39 × 140 mm, menos de 100 g, cabo de 2 m</td></tr>
                   <tr><th scope="row">Proteção contra a água</th><td>Sondas IPX8<small>Unidade principal sem proteção contra líquidos</small></td></tr>
@@ -2178,7 +2181,8 @@
               </table>
             </div>
 
-            <a class="es-spec es-doc sd-doc" href="https://www.speculum.pt/files/files/pdfs/ED0000SD3%20%20%20%20%20%20%20%20%20.pdf" target="_blank" rel="noopener">
+            <div class="sd-side">
+              <a class="es-spec es-doc sd-doc" href="https://www.speculum.pt/files/files/pdfs/ED0000SD3%20%20%20%20%20%20%20%20%20.pdf" target="_blank" rel="noopener">
               <img src="images/products/sd3-ficha.webp" alt="" width="900" height="636" loading="lazy">
               <div>
                 <span>Ficha técnica · PDF</span>
@@ -2186,6 +2190,15 @@
                 <em>Abrir a ficha da Speculum →</em>
               </div>
             </a>
+              <figure class="es-spec kc-pack sd-probe">
+                <img src="images/products/sd3-sonda.webp" alt="Sonda obstétrica do Doppler EDAN SD3, arrumada no topo do aparelho" width="470" height="300" loading="lazy">
+                <figcaption>
+                  <span>Sonda obstétrica</span>
+                  <strong>2 ou 3 MHz, à prova de água (IPX8)</strong>
+                  <em>39 × 140 mm, menos de 100 g, cabo de 2 m.</em>
+                </figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </section>
@@ -2754,13 +2767,19 @@
      intermitente, 2 MHz para gravidez mais avançada, sondas vasculares 4/5/8 MHz); folheto EDAN USA EDASD3.02
      (plug-and-play, desligar ao pousar a sonda no suporte só no SD3 Plus e SD3 Pro, base de carregamento);
      PDF da Speculum "ED0000SD3         .pdf" e fichas speculum.pt 43438 (SD3) e 50301 (SD3 Plus, ED2560027).
+     Página oficial EDAN USA do SD3 https://edanusa.com/product/sd3-ultrasonic-pocket-doppler/ (auscultação intermitente,
+     deteção de rotina da FCF, "AA batteries compatible", 9 semanas com 3 MHz) e do SD3 Pro (lítio, gravação e reprodução,
+     desligar ao pousar a sonda no suporte só no Plus e no Pro). Revisão de 2026-12-03: dimensões pela ordem do data sheet
+     (P × L × A = 168 × 31 × 67 mm; o PDF da Speculum dá os mesmos valores noutra ordem) e fabricante como no data sheet
+     (Edan Instruments, Inc., Shenzhen). O data sheet dá os ≥10 h com pilhas AA na secção "SD3 Vascular/SD3 Lite"; que o SD3
+     usa pilhas AA vem da página da EDAN USA, do folheto EDASD3.02 e do PDF da Speculum.
      O SD3 já não aparece no site global edan.com (a página do produto dá erro). Não usado: os 900 mAh da
      bateria do Pro (a brochura americana contradiz os 2600 mAh do data sheet) e a duração da gravação
      (40 s na brochura, 240 s no data sheet); por isso a página não dá esses valores. -->
 <!-- Imagens (images/products/, oficiais da EDAN, das páginas do SD3 em edanusa.com): sd3-doppler
      (wp-content/uploads/sites/12/2019/04/img_11844.jpg), sd3-ecra e sd3-sonda (recortes da mesma fotografia),
      sd3-plus-pro (img_11846.jpg, igual à img_11847.jpg, usada nas páginas do SD3 Plus e do SD3 Pro, com o carregador),
-     sd3-ficha (primeira página do PDF da Speculum). Os relacionados usam as imagens da loja speculum.pt. -->
+     sd3-ficha (primeira página do PDF da Speculum). A img_11844 e a img_11846 estão as duas na galeria da página EDAN USA do SD3. Os relacionados usam as imagens da loja speculum.pt. -->
 
 </body>
 </html>

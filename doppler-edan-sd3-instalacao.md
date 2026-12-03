@@ -4,7 +4,7 @@
 
 - a descrição curta deixa de ser só "Doppler portátil com ecrã OLED…" e passa a ter a lista de características;
 - a fotografia passa a ser a oficial da EDAN, sem a marca de água;
-- por baixo da ficha aparecem as secções Características, Pensado ao pormenor, Versões (SD3, SD3 Plus e SD3 Pro), Especificações (com a ficha em PDF) e Relacionados (SD1, SD5 e Sonotrax II).
+- por baixo da ficha aparecem as secções Características, Pensado ao pormenor, Versões (SD3, SD3 Plus e SD3 Pro), Especificações (com a ficha em PDF e a fotografia da sonda) e Relacionados (SD1, SD5 e Sonotrax II).
 
 O botão "Voltar atrás" fica escondido, tal como no anuscópio e na cureta KAI.
 
@@ -19,12 +19,13 @@ O botão "Voltar atrás" fica escondido, tal como no anuscópio e na cureta KAI.
 | `images/products/sd3-ecra.webp` | `public_html/images/products/` |
 | `images/products/sd3-plus-pro.webp` | `public_html/images/products/` |
 | `images/products/sd3-ficha.webp` | `public_html/images/products/` |
+| `images/products/sd3-sonda.webp` | `public_html/images/products/` |
 
 A pasta `images/products` já existe no servidor, porque foi criada para a Endosampler.
 
 1. Entre no **cPanel** e abra o **Gestor de Ficheiros** (File Manager).
 2. Em `public_html`, clique em **Carregar** (Upload) e envie o `doppler-edan-sd3.php`.
-3. Entre em `images/products` e carregue as 4 imagens.
+3. Entre em `images/products` e carregue as 5 imagens.
 4. Abra https://www.speculum.pt/doppler-edan-sd3.php no navegador. Deve ver a ficha com as secções novas por baixo. Nesta fase, a ficha antiga continua igual para toda a gente.
 
 ## Fazer a ficha antiga abrir a página nova (redirecionamento)
