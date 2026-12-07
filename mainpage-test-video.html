@@ -2117,8 +2117,14 @@ body { padding-top: var(--header-height); }
     object-position: var(--slide-position-x, 50%) var(--slide-position-y, 50%);
     opacity: 0; transition: opacity .6s ease; pointer-events: none; background: transparent; }
   .hero-slider .slide-video.a-tocar { opacity: 1; }
+  /* No telemóvel não há vídeo: fica a imagem do slide (a versão para telemóvel, se existir). */
+  @media (max-width: 768px) { .hero-slider .slide-video { display: none; } }
+  /* Slides com imagem própria para telemóvel (vertical, equipamento em cima): a camada escura
+     passa a ser de cima para baixo, para o equipamento se ver por cima do texto. */
   @media (max-width: 768px) {
-    .hero-slider .slide-video { object-position: var(--slide-position-x-mobile, var(--slide-position-x, 50%)) var(--slide-position-y-mobile, var(--slide-position-y, 50%)); }
+    .hero-slider .swiper-slide[style*="--slide-image-mobile"] .slide-overlay {
+      background: linear-gradient(180deg, rgba(7, 16, 31, .05) 0%, rgba(7, 16, 31, .25) 22%, rgba(7, 16, 31, .78) 40%, rgba(7, 16, 31, .9) 60%, rgba(7, 16, 31, .94) 100%) !important;
+    }
   }
   @media (prefers-reduced-motion: reduce) { .hero-slider .slide-video { display: none; } }
 </style>
@@ -2250,7 +2256,7 @@ body { padding-top: var(--header-height); }
     <div class="swiper-wrapper">
       <!-- SLIDER-INICIO: gerado pelo backoffice (slider-admin). Não editar à mão entre estes marcadores. -->
       <!-- Slide 1: Ecógrafos Samsung premium -->
-      <div class="swiper-slide slide-premium" style="--slide-image: url('https://www.speculum.pt/page/Site-Speculum/images/Slider_ecografos_premium_principal_samsung.png');">
+      <div class="swiper-slide slide-premium" style="--slide-image: url('https://www.speculum.pt/page/Site-Speculum/images/Slider_ecografos_premium_principal_samsung.png'); --slide-image-mobile: url('images/Slider_mobile_R20.jpg');">
         <video class="slide-video" data-src="videos/R20-gradiente-sem-texto-sem-som-18s-1080p.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
         <div class="slide-overlay" aria-hidden="true"></div>
         <div class="slide-content">
@@ -2281,7 +2287,7 @@ body { padding-top: var(--header-height); }
       </div>
 
       <!-- Slide 3: Kosmos · ecografia ultraportátil -->
-      <div class="swiper-slide" style="--slide-image: url('https://www.speculum.pt/page/Site-Speculum/images/Slider_principal_kosmos.jpg');">
+      <div class="swiper-slide" style="--slide-image: url('https://www.speculum.pt/page/Site-Speculum/images/Slider_principal_kosmos.jpg'); --slide-image-mobile: url('images/Slider_mobile_EchoNous.jpg');">
         <video class="slide-video" data-src="videos/EchoNous-planos-mais-nitidos-18s-1080p.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
         <div class="slide-overlay" aria-hidden="true"></div>
         <div class="slide-content">
@@ -2296,7 +2302,7 @@ body { padding-top: var(--header-height); }
       </div>
 
       <!-- Slide 4: GyneLase -->
-      <div class="swiper-slide slide-gynelase" style="--slide-image: url('https://www.speculum.pt/page/Site-Speculum/images/Slider_principal_gynelase_humanizado.png');">
+      <div class="swiper-slide slide-gynelase" style="--slide-image: url('https://www.speculum.pt/page/Site-Speculum/images/Slider_principal_gynelase_humanizado.png'); --slide-image-mobile: url('images/Slider_mobile_GyneLase.jpg');">
         <video class="slide-video" data-src="videos/GyneLase-18s-1080p-sem-texto-sem-som.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
         <div class="slide-overlay" aria-hidden="true"></div>
         <div class="slide-content">
@@ -2488,11 +2494,13 @@ body { padding-top: var(--header-height); }
   // segurança para o caso de o vídeo encravar. Sem vídeo utilizável, conta o DELAY normal.
   const MAX_VIDEO = 45000;
   const pouparDados = !!(navigator.connection && navigator.connection.saveData);
+  // No telemóvel o slide mostra a imagem (poupa dados e o vídeo horizontal ficava cortado).
+  const telemovel = window.matchMedia('(max-width: 768px)');
   const videos = slides.map(slide => slide.querySelector('video.slide-video'));
   let currentSlide = 0;
   let slideInterval = null;
   let autoplayLigado = false;
-  const videoUtil = video => !!video && !video.dataset.falhou && !reducedMotion.matches && !pouparDados;
+  const videoUtil = video => !!video && !video.dataset.falhou && !reducedMotion.matches && !pouparDados && !telemovel.matches;
   function videoFalhou(video) {
     video.dataset.falhou = '1';
     video.classList.remove('a-tocar');
@@ -2532,6 +2540,7 @@ body { padding-top: var(--header-height); }
     slideInterval = setTimeout(nextSlide, videoUtil(videos[currentSlide]) ? MAX_VIDEO : DELAY);
   }
   reducedMotion.addEventListener('change', () => { atualizarVideos(); agendar(); });
+  telemovel.addEventListener('change', () => { atualizarVideos(); agendar(); });
   const bullets = slides.map((slide, index) => {
     const bullet = document.createElement('button');
     bullet.type = 'button';
