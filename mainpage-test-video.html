@@ -2131,10 +2131,12 @@ body { padding-top: var(--header-height); }
      o vídeo encosta à direita e o lado esquerdo fica com o mesmo azul-escuro do vídeo. */
   @media (min-width: 769px) {
     .hero-slider { container-type: size; }
+    .hero-slider .slide-gynelase { background-color: rgb(7, 16, 31); background-position: 85% 50%; }
     .hero-slider .slide-gynelase .slide-video { object-position: 85% 50%; background: rgb(7, 16, 31); }
-    .hero-slider .slide-gynelase .slide-video.a-tocar ~ .slide-overlay { background: linear-gradient(90deg, rgba(7, 16, 31, .55) 0%, rgba(7, 16, 31, .25) 40%, rgba(7, 16, 31, 0) 60%); }
+    .hero-slider .slide-gynelase .slide-overlay { background: linear-gradient(90deg, rgba(7, 16, 31, .55) 0%, rgba(7, 16, 31, .25) 40%, rgba(7, 16, 31, 0) 60%); }
   }
   @container (min-aspect-ratio: 16/9) {
+    .hero-slider .slide-gynelase { background-size: contain; background-repeat: no-repeat; background-position: 100% 50%; }
     .hero-slider .slide-gynelase .slide-video { object-fit: contain; object-position: 100% 50%; }
   }
 </style>
@@ -2312,7 +2314,7 @@ body { padding-top: var(--header-height); }
       </div>
 
       <!-- Slide 4: GyneLase -->
-      <div class="swiper-slide slide-gynelase" style="--slide-image: url('https://www.speculum.pt/page/Site-Speculum/images/Slider_principal_gynelase_humanizado.png'); --slide-image-mobile: url('images/Slider_mobile_GyneLase_v3.jpg');">
+      <div class="swiper-slide slide-gynelase" style="--slide-image: url('images/Slider_principal_GyneLase_video.jpg'); --slide-image-mobile: url('images/Slider_mobile_GyneLase_v3.jpg');">
         <video class="slide-video" data-src="videos/GyneLase-PixVerse-1080p-fotograma-final.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
         <div class="slide-overlay" aria-hidden="true"></div>
         <div class="slide-content">
