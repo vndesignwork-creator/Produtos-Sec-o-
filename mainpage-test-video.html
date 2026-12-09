@@ -2127,6 +2127,16 @@ body { padding-top: var(--header-height); }
     }
   }
   @media (prefers-reduced-motion: reduce) { .hero-slider .slide-video { display: none; } }
+  /* GyneLase: o vídeo mostra-se inteiro. Quando o slider é mais largo do que o vídeo (16:9),
+     o vídeo encosta à direita e o lado esquerdo fica com o mesmo azul-escuro do vídeo. */
+  @media (min-width: 769px) {
+    .hero-slider { container-type: size; }
+    .hero-slider .slide-gynelase .slide-video { object-position: 85% 50%; background: rgb(7, 16, 31); }
+    .hero-slider .slide-gynelase .slide-video.a-tocar ~ .slide-overlay { background: linear-gradient(90deg, rgba(7, 16, 31, .55) 0%, rgba(7, 16, 31, .25) 40%, rgba(7, 16, 31, 0) 60%); }
+  }
+  @container (min-aspect-ratio: 16/9) {
+    .hero-slider .slide-gynelase .slide-video { object-fit: contain; object-position: 100% 50%; }
+  }
 </style>
 </head>
 <body class="has-mainnav mouse-user">
