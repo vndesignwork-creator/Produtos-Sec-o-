@@ -2130,14 +2130,17 @@ body { padding-top: var(--header-height); }
   /* GyneLase: o vídeo mostra-se inteiro. Quando o slider é mais largo do que o vídeo (16:9),
      o vídeo encosta à direita e o lado esquerdo fica com o mesmo azul-escuro do vídeo. */
   @media (min-width: 769px) {
-    .hero-slider { container-type: size; }
+    .hero-slider { container-type: size; background-color: rgb(7, 16, 31); }
     .hero-slider .slide-gynelase { background-color: rgb(7, 16, 31); background-position: 85% 50%; }
     .hero-slider .slide-gynelase .slide-video { object-position: 85% 50%; background: rgb(7, 16, 31); }
     .hero-slider .slide-gynelase .slide-overlay { background: linear-gradient(90deg, rgba(7, 16, 31, .55) 0%, rgba(7, 16, 31, .25) 40%, rgba(7, 16, 31, 0) 60%); }
   }
   @container (min-aspect-ratio: 16/9) {
     .hero-slider .slide-gynelase { background-size: contain; background-repeat: no-repeat; background-position: 100% 50%; }
-    .hero-slider .slide-gynelase .slide-video { object-fit: contain; object-position: 100% 50%; }
+    .hero-slider .slide-gynelase .slide-video { object-fit: contain; object-position: 100% 50%;
+      /* esbate a aresta esquerda do vídeo (dentro da zona escura dele) para não se ver emenda */
+      -webkit-mask-image: linear-gradient(90deg, transparent calc(100cqw - 177.78cqh), #000 calc(100cqw - 177.78cqh + 40cqh));
+              mask-image: linear-gradient(90deg, transparent calc(100cqw - 177.78cqh), #000 calc(100cqw - 177.78cqh + 40cqh)); }
   }
 </style>
 </head>
