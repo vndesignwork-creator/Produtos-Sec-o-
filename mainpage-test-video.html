@@ -2132,15 +2132,19 @@ body { padding-top: var(--header-height); }
   @media (min-width: 769px) {
     .hero-slider { container-type: size; background-color: rgb(7, 16, 31); }
     .hero-slider .slide-gynelase { background-color: rgb(7, 16, 31); background-position: 85% 50%; }
-    .hero-slider .slide-gynelase .slide-video { object-position: 85% 50%; background: rgb(7, 16, 31); }
+    /* A fronteira entre o azul-escuro e o fundo claro mexe-se no próprio vídeo (cortes de cena).
+       Essa zona fica tapada pela imagem parada do 1.º fotograma (fundo do slide, mesmo enquadramento)
+       e o vídeo só aparece a partir de 48% da largura dele, com transição suave até 62%. */
+    .hero-slider .slide-gynelase .slide-video { object-position: 85% 50%;
+      -webkit-mask-image: linear-gradient(90deg, transparent calc(0.85 * (100cqw - 177.78cqh) + 85.33cqh), #000 calc(0.85 * (100cqw - 177.78cqh) + 110.22cqh));
+              mask-image: linear-gradient(90deg, transparent calc(0.85 * (100cqw - 177.78cqh) + 85.33cqh), #000 calc(0.85 * (100cqw - 177.78cqh) + 110.22cqh)); }
     .hero-slider .slide-gynelase .slide-overlay { background: linear-gradient(90deg, rgba(7, 16, 31, .55) 0%, rgba(7, 16, 31, .25) 40%, rgba(7, 16, 31, 0) 60%); }
   }
   @container (min-aspect-ratio: 16/9) {
     .hero-slider .slide-gynelase { background-size: contain; background-repeat: no-repeat; background-position: 100% 50%; }
     .hero-slider .slide-gynelase .slide-video { object-fit: contain; object-position: 100% 50%;
-      /* esbate a aresta esquerda do vídeo (dentro da zona escura dele) para não se ver emenda */
-      -webkit-mask-image: linear-gradient(90deg, transparent calc(100cqw - 177.78cqh), #000 calc(100cqw - 177.78cqh + 40cqh));
-              mask-image: linear-gradient(90deg, transparent calc(100cqw - 177.78cqh), #000 calc(100cqw - 177.78cqh + 40cqh)); }
+      -webkit-mask-image: linear-gradient(90deg, transparent calc(100cqw - 177.78cqh + 85.33cqh), #000 calc(100cqw - 177.78cqh + 110.22cqh));
+              mask-image: linear-gradient(90deg, transparent calc(100cqw - 177.78cqh + 85.33cqh), #000 calc(100cqw - 177.78cqh + 110.22cqh)); }
   }
 </style>
 </head>
