@@ -1537,6 +1537,22 @@
     .hi-model-link { display: inline-block; margin-top: 14px; color: #005a85; font-size: 13px; font-weight: 700; text-decoration: none; }
     .hi-model-link:hover { color: #087fa8; text-decoration: underline; text-underline-offset: 3px; }
     #root .es-doc img { object-fit: contain; background: #fff; }
+    /* Ficha técnica de cada modelo, fechada por defeito (<details> nativo) */
+    .hi-ficha { margin-top: 16px; border-top: 1px solid var(--line); }
+    .hi-ficha summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0 0; cursor: pointer; list-style: none; color: #005a85; font-size: 13px; font-weight: 700; }
+    .hi-ficha summary::-webkit-details-marker { display: none; }
+    .hi-ficha summary::after { content: ""; flex: none; width: 8px; height: 8px; margin-inline-end: 4px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-3px); transition: transform .2s ease; }
+    .hi-ficha[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+    .hi-ficha summary:hover { color: #087fa8; }
+    .hi-ficha summary:focus-visible { outline: 2px solid #087fa8; outline-offset: 3px; border-radius: 4px; }
+    #root .hi-ficha table { width: 100%; margin: 10px 0 0; border-collapse: collapse; font-size: 13px; }
+    #root .hi-ficha th, #root .hi-ficha td { padding: 8px 0; border: 0; border-top: 1px solid var(--line); text-align: start; vertical-align: top; background: transparent; line-height: 1.45; }
+    #root .hi-ficha tr:first-child th, #root .hi-ficha tr:first-child td { border-top: 0; }
+    #root .hi-ficha th { width: 42%; padding-inline-end: 12px; color: var(--muted); font-weight: 700; }
+    #root .hi-ficha td { color: var(--text); }
+    .hi-model-link { margin-top: 12px; }
+    /* abrir a ficha de um cartão não estica o vizinho da mesma linha */
+    #root #hiModelos .es-model-grid { align-items: start; }
     @media (max-width: 620px) { #root .hi-hero h1 { font-size: 38px !important; } }
     @media (max-width: 480px) { #root .hi-hero .es-hero-main img { height: 150px; } }
   </style>
@@ -2064,6 +2080,22 @@
                 <h3>MP Clamp ligeiramente curva</h3>
                 <p>A MP Clamp de 24 cm com uma curva suave na ponta, perto do eixo do instrumento.</p>
                 <div class="bx-prod-specs"><span>Ligeiramente curva</span><span>24 cm</span></div>
+                <details class="hi-ficha">
+                  <summary>Características técnicas</summary>
+                  <table>
+                    <tbody>
+                    <tr><th scope="row">Ref. Speculum</th><td>MM0336542</td></tr>
+                    <tr><th scope="row">Ref. fabricante</th><td>Marina 336-542</td></tr>
+                    <tr><th scope="row">Família</th><td>MP Clamp</td></tr>
+                    <tr><th scope="row">Curvatura</th><td>Ligeiramente curva</td></tr>
+                    <tr><th scope="row">Comprimento</th><td>24 cm (9,5″)</td></tr>
+                    <tr><th scope="row">Material</th><td>Aço inoxidável</td></tr>
+                    <tr><th scope="row">Fecho</th><td>Cremalheira</td></tr>
+                    <tr><th scope="row">Utilização</th><td>Reutilizável · esterilizar antes de cada uso</td></tr>
+                    <tr><th scope="row">Embalagem</th><td>1 unidade</td></tr>
+                    </tbody>
+                  </table>
+                </details>
                 <a class="hi-model-link" href="https://www.speculum.pt/pt/produtos/1180-histerectomia/51843-pinca-histerectomia-mp-curva-24-cm">Ver ficha →</a>
               </div>
             </article>
@@ -2074,6 +2106,22 @@
                 <h3>MP Clamp fortemente curva</h3>
                 <p>O mesmo corpo de 24 cm, com a ponta mais curva para contornar o útero até ao ligamento.</p>
                 <div class="bx-prod-specs"><span>Fortemente curva</span><span>24 cm</span></div>
+                <details class="hi-ficha">
+                  <summary>Características técnicas</summary>
+                  <table>
+                    <tbody>
+                    <tr><th scope="row">Ref. Speculum</th><td>MM0336543</td></tr>
+                    <tr><th scope="row">Ref. fabricante</th><td>Marina 336-543</td></tr>
+                    <tr><th scope="row">Família</th><td>MP Clamp</td></tr>
+                    <tr><th scope="row">Curvatura</th><td>Fortemente curva</td></tr>
+                    <tr><th scope="row">Comprimento</th><td>24 cm (9,5″)</td></tr>
+                    <tr><th scope="row">Material</th><td>Aço inoxidável</td></tr>
+                    <tr><th scope="row">Fecho</th><td>Cremalheira</td></tr>
+                    <tr><th scope="row">Utilização</th><td>Reutilizável · esterilizar antes de cada uso</td></tr>
+                    <tr><th scope="row">Embalagem</th><td>1 unidade</td></tr>
+                    </tbody>
+                  </table>
+                </details>
                 <a class="hi-model-link" href="https://www.speculum.pt/pt/produtos/1180-histerectomia/51840-pinca-histerectomia-mp-24cm">Ver ficha →</a>
               </div>
             </article>
@@ -2084,6 +2132,22 @@
                 <h3>MP Clamp ligeiramente curva 30,5 cm</h3>
                 <p>A versão longa da MP Clamp ligeiramente curva, para campos operatórios mais profundos.</p>
                 <div class="bx-prod-specs"><span>Ligeiramente curva</span><span>30,5 cm</span></div>
+                <details class="hi-ficha">
+                  <summary>Características técnicas</summary>
+                  <table>
+                    <tbody>
+                    <tr><th scope="row">Ref. Speculum</th><td>MM0336602</td></tr>
+                    <tr><th scope="row">Ref. fabricante</th><td>Marina 336-602</td></tr>
+                    <tr><th scope="row">Família</th><td>MP Clamp</td></tr>
+                    <tr><th scope="row">Curvatura</th><td>Ligeiramente curva</td></tr>
+                    <tr><th scope="row">Comprimento</th><td>30,5 cm (12″)</td></tr>
+                    <tr><th scope="row">Material</th><td>Aço inoxidável</td></tr>
+                    <tr><th scope="row">Fecho</th><td>Cremalheira</td></tr>
+                    <tr><th scope="row">Utilização</th><td>Reutilizável · esterilizar antes de cada uso</td></tr>
+                    <tr><th scope="row">Embalagem</th><td>1 unidade</td></tr>
+                    </tbody>
+                  </table>
+                </details>
                 <a class="hi-model-link" href="https://www.speculum.pt/pt/produtos/1180-histerectomia/51848-pinca-histerectomia-curva-30cm">Ver ficha →</a>
               </div>
             </article>
@@ -2094,6 +2158,23 @@
                 <h3>M.D. Anderson</h3>
                 <p>Pinça curva de 35 cm, usada em muitas histerectomias para clampear os ligamentos resistentes de cada lado do útero.</p>
                 <div class="bx-prod-specs"><span>Curva</span><span>35 cm</span></div>
+                <details class="hi-ficha">
+                  <summary>Características técnicas</summary>
+                  <table>
+                    <tbody>
+                    <tr><th scope="row">Ref. Speculum</th><td>MM0336129</td></tr>
+                    <tr><th scope="row">Ref. fabricante</th><td>Marina 336-129</td></tr>
+                    <tr><th scope="row">Família</th><td>M.D. Anderson</td></tr>
+                    <tr><th scope="row">Curvatura</th><td>Curva</td></tr>
+                    <tr><th scope="row">Comprimento</th><td>35 cm (14″)</td></tr>
+                    <tr><th scope="row">Material</th><td>Aço inoxidável</td></tr>
+                    <tr><th scope="row">Fecho</th><td>Cremalheira</td></tr>
+                    <tr><th scope="row">Utilização</th><td>Reutilizável · esterilizar antes de cada uso</td></tr>
+                    <tr><th scope="row">Embalagem</th><td>1 unidade</td></tr>
+                    <tr><th scope="row">No fabricante</th><td>Também em 28, 41 e 45 cm (sob consulta)</td></tr>
+                    </tbody>
+                  </table>
+                </details>
                 <a class="hi-model-link" href="https://www.speculum.pt/pt/produtos/1180-histerectomia/51853-pinca-histerectomia-aderson-35cm">Ver ficha →</a>
               </div>
             </article>
@@ -2104,6 +2185,21 @@
                 <h3>Glenner curva à esquerda</h3>
                 <p>Ponta curva para a esquerda, para clampear os ligamentos de um dos lados do útero. Forma par com a Glenner à direita.</p>
                 <div class="bx-prod-specs"><span>Curva à esquerda</span></div>
+                <details class="hi-ficha">
+                  <summary>Características técnicas</summary>
+                  <table>
+                    <tbody>
+                    <tr><th scope="row">Ref. Speculum</th><td>MM0336142</td></tr>
+                    <tr><th scope="row">Família</th><td>Glenner</td></tr>
+                    <tr><th scope="row">Curvatura</th><td>Curva à esquerda</td></tr>
+                    <tr><th scope="row">Comprimento</th><td>Sob consulta</td></tr>
+                    <tr><th scope="row">Fecho</th><td>Cremalheira</td></tr>
+                    <tr><th scope="row">Utilização</th><td>Reutilizável</td></tr>
+                    <tr><th scope="row">Embalagem</th><td>1 unidade</td></tr>
+                    <tr><th scope="row">Par</th><td>Glenner curva à direita (MM0336144)</td></tr>
+                    </tbody>
+                  </table>
+                </details>
                 <a class="hi-model-link" href="https://www.speculum.pt/pt/produtos/1180-histerectomia/51845-pinca-histerectomia-glenner-curva-esq">Ver ficha →</a>
               </div>
             </article>
@@ -2114,6 +2210,21 @@
                 <h3>Glenner curva à direita</h3>
                 <p>A versão espelhada da Glenner à esquerda. Usadas em conjunto, servem os dois lados do útero.</p>
                 <div class="bx-prod-specs"><span>Curva à direita</span><span>21 cm</span></div>
+                <details class="hi-ficha">
+                  <summary>Características técnicas</summary>
+                  <table>
+                    <tbody>
+                    <tr><th scope="row">Ref. Speculum</th><td>MM0336144</td></tr>
+                    <tr><th scope="row">Família</th><td>Glenner</td></tr>
+                    <tr><th scope="row">Curvatura</th><td>Curva à direita</td></tr>
+                    <tr><th scope="row">Comprimento</th><td>21 cm</td></tr>
+                    <tr><th scope="row">Fecho</th><td>Cremalheira</td></tr>
+                    <tr><th scope="row">Utilização</th><td>Reutilizável</td></tr>
+                    <tr><th scope="row">Embalagem</th><td>1 unidade</td></tr>
+                    <tr><th scope="row">Par</th><td>Glenner curva à esquerda (MM0336142)</td></tr>
+                    </tbody>
+                  </table>
+                </details>
                 <a class="hi-model-link" href="https://www.speculum.pt/pt/produtos/1180-histerectomia/51852-pinca-histerectomia-glenner-21cm-curva-d">Ver ficha →</a>
               </div>
             </article>
