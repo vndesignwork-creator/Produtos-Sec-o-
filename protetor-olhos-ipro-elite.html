@@ -1582,6 +1582,12 @@
     .ip-opiniao-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
     .ip-opiniao-grid strong { display: block; color: #00527f; font-family: "Montserrat", sans-serif; font-size: 28px; font-weight: 800; line-height: 1.1; }
     .ip-opiniao-grid span { display: block; margin-top: 6px; color: #617581; font-size: 13px; line-height: 1.5; }
+    /* O stylesheet.css do site, em modo escuro (prefers-color-scheme: dark), põe fundo branco, moldura e sombra
+       em todas as imagens: os logótipos brancos do rodapé ficavam caixas brancas. Esta página não usa esse modo. */
+    @media (prefers-color-scheme: dark) {
+      :is(#root, .speculum-footer) img { background-color: transparent; padding: 0; box-shadow: none; }
+      #root .ip-hero .bx-hero-visual figure.ip-foto img { background: #bbbac2; }
+    }
     .ip-opiniao-fonte { margin: 14px 0 0; color: var(--muted); font-size: 12px; }
 
     @media (max-width: 900px) {
