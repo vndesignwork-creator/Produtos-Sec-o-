@@ -883,8 +883,6 @@
       .main-header .header-account { width: 44px; height: 44px; border: 1px solid #dce7ef; border-radius: 6px; }
       .main-header .header-account-copy { display: none; }
     }
-    /* Sombra em tom ameixa, exclusiva do slide GyneLase. */
-    .slide-gynelase .slide-overlay { background: linear-gradient(90deg, rgba(3, 20, 42, .90) 0%, rgba(3, 20, 42, .85) 35%, rgba(3, 20, 42, .65) 50%, rgba(3, 20, 42, .32) 68%, rgba(3, 20, 42, .08) 85%, rgba(3, 20, 42, 0) 100%); }
   
     /* Primeiro slide: contraste para leitura e equipamento iluminado à direita. */
     .slide-premium .slide-content { max-width: 700px; }
@@ -2127,32 +2125,6 @@ body { padding-top: var(--header-height); }
     }
   }
   @media (prefers-reduced-motion: reduce) { .hero-slider .slide-video { display: none; } }
-  /* GyneLase: o vídeo mostra-se inteiro. Quando o slider é mais largo do que o vídeo (16:9),
-     o vídeo encosta à direita e o lado esquerdo fica com o mesmo azul-escuro do vídeo. */
-  @media (min-width: 769px) {
-    .hero-slider { container-type: size; background-color: rgb(7, 16, 31); }
-    .hero-slider .slide-gynelase { background-color: rgb(7, 16, 31); background-position: 85% 50%; }
-    /* A margem esquerda do vídeo aparece aos poucos, ainda dentro da zona azul-escura dele,
-       para não se ver a aresta do vídeo contra o fundo da página (até 40% da largura do vídeo). */
-    .hero-slider .slide-gynelase .slide-video { object-position: 85% 50%;
-      -webkit-mask-image: linear-gradient(90deg, transparent calc(0.85 * (100cqw - 177.78cqh)), #000 calc(0.85 * (100cqw - 177.78cqh) + 71.11cqh));
-              mask-image: linear-gradient(90deg, transparent calc(0.85 * (100cqw - 177.78cqh)), #000 calc(0.85 * (100cqw - 177.78cqh) + 71.11cqh)); }
-    /* gradiente azul (o mesmo do slide dos ecógrafos), por cima do vídeo e da imagem */
-    .hero-slider .slide-gynelase .slide-overlay { background: linear-gradient(90deg, rgba(3, 20, 42, .88) 0%, rgba(3, 20, 42, .80) 30%, rgba(3, 20, 42, .45) 44%, rgba(3, 20, 42, .12) 51%, rgba(3, 20, 42, 0) 55%); }
-  }
-  /* No telemóvel, o mesmo azul na camada vertical (equipamento em cima, texto em baixo). */
-  @media (max-width: 768px) {
-    .hero-slider .swiper-slide.slide-gynelase .slide-overlay {
-      background: linear-gradient(180deg, rgba(3, 20, 42, .05) 0%, rgba(3, 20, 42, .25) 22%, rgba(3, 20, 42, .78) 40%, rgba(3, 20, 42, .9) 60%, rgba(3, 20, 42, .94) 100%) !important;
-    }
-  }
-  @container (min-aspect-ratio: 16/9) {
-    /* Vídeo ampliado 10% (encostado à direita, corta 5% em cima e em baixo) para a zona escura do vídeo acabar mais à esquerda. */
-    .hero-slider .slide-gynelase { background-size: auto 110%; background-repeat: no-repeat; background-position: 100% 50%; }
-    .hero-slider .slide-gynelase .slide-video { object-fit: contain; object-position: 100% 50%; transform: scale(1.1); transform-origin: 100% 50%;
-      -webkit-mask-image: linear-gradient(90deg, transparent calc(100cqw - 177.78cqh), #000 calc(100cqw - 177.78cqh + 71.11cqh));
-              mask-image: linear-gradient(90deg, transparent calc(100cqw - 177.78cqh), #000 calc(100cqw - 177.78cqh + 71.11cqh)); }
-  }
 </style>
 </head>
 <body class="has-mainnav mouse-user">
@@ -2328,8 +2300,8 @@ body { padding-top: var(--header-height); }
       </div>
 
       <!-- Slide 4: GyneLase -->
-      <div class="swiper-slide slide-gynelase" style="--slide-image: url('images/Slider_principal_GyneLase_video_v2.jpg'); --slide-image-mobile: url('images/Slider_mobile_GyneLase_v4.jpg'); --slide-position-y-mobile: 0%;">
-        <video class="slide-video" data-src="videos/GyneLase-1080p-animacao-invertida-sem-imagem-final.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+      <div class="swiper-slide slide-gynelase" style="--slide-image: url('images/Slider_principal_GyneLase_video_v3.jpg'); --slide-image-mobile: url('images/Slider_mobile_GyneLase_v4.jpg'); --slide-position-y: 50%; --slide-position-y-mobile: 0%;">
+        <video class="slide-video" data-src="videos/GyneLase-intermedic-animacao-invertida-16x9-v2.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
         <div class="slide-overlay" aria-hidden="true"></div>
         <div class="slide-content">
           <span class="slide-tag">Inovação em Ginecologia</span>
