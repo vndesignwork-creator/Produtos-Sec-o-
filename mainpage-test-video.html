@@ -884,7 +884,7 @@
       .main-header .header-account-copy { display: none; }
     }
     /* Sombra em tom ameixa, exclusiva do slide GyneLase. */
-    .slide-gynelase .slide-overlay { background: linear-gradient(90deg, rgba(49, 24, 48, .90) 0%, rgba(49, 24, 48, .85) 35%, rgba(49, 24, 48, .65) 50%, rgba(49, 24, 48, .32) 68%, rgba(49, 24, 48, .08) 85%, rgba(49, 24, 48, 0) 100%); }
+    .slide-gynelase .slide-overlay { background: linear-gradient(90deg, rgba(3, 20, 42, .90) 0%, rgba(3, 20, 42, .85) 35%, rgba(3, 20, 42, .65) 50%, rgba(3, 20, 42, .32) 68%, rgba(3, 20, 42, .08) 85%, rgba(3, 20, 42, 0) 100%); }
   
     /* Primeiro slide: contraste para leitura e equipamento iluminado à direita. */
     .slide-premium .slide-content { max-width: 700px; }
@@ -2137,13 +2137,13 @@ body { padding-top: var(--header-height); }
     .hero-slider .slide-gynelase .slide-video { object-position: 85% 50%;
       -webkit-mask-image: linear-gradient(90deg, transparent calc(0.85 * (100cqw - 177.78cqh)), #000 calc(0.85 * (100cqw - 177.78cqh) + 71.11cqh));
               mask-image: linear-gradient(90deg, transparent calc(0.85 * (100cqw - 177.78cqh)), #000 calc(0.85 * (100cqw - 177.78cqh) + 71.11cqh)); }
-    /* gradiente rosa (ameixa) da versão antiga, por cima do vídeo e da imagem */
-    .hero-slider .slide-gynelase .slide-overlay { background: linear-gradient(90deg, rgba(49, 24, 48, .90) 0%, rgba(49, 24, 48, .85) 35%, rgba(49, 24, 48, .65) 50%, rgba(49, 24, 48, .32) 68%, rgba(49, 24, 48, .08) 85%, rgba(49, 24, 48, 0) 100%); }
+    /* gradiente azul (o mesmo do slide dos ecógrafos), por cima do vídeo e da imagem */
+    .hero-slider .slide-gynelase .slide-overlay { background: linear-gradient(90deg, rgba(3, 20, 42, .90) 0%, rgba(3, 20, 42, .85) 35%, rgba(3, 20, 42, .65) 50%, rgba(3, 20, 42, .32) 68%, rgba(3, 20, 42, .08) 85%, rgba(3, 20, 42, 0) 100%); }
   }
-  /* No telemóvel, o mesmo rosa na camada vertical (equipamento em cima, texto em baixo). */
+  /* No telemóvel, o mesmo azul na camada vertical (equipamento em cima, texto em baixo). */
   @media (max-width: 768px) {
     .hero-slider .swiper-slide.slide-gynelase .slide-overlay {
-      background: linear-gradient(180deg, rgba(49, 24, 48, .05) 0%, rgba(49, 24, 48, .25) 22%, rgba(49, 24, 48, .78) 40%, rgba(49, 24, 48, .9) 60%, rgba(49, 24, 48, .94) 100%) !important;
+      background: linear-gradient(180deg, rgba(3, 20, 42, .05) 0%, rgba(3, 20, 42, .25) 22%, rgba(3, 20, 42, .78) 40%, rgba(3, 20, 42, .9) 60%, rgba(3, 20, 42, .94) 100%) !important;
     }
   }
   @container (min-aspect-ratio: 16/9) {
