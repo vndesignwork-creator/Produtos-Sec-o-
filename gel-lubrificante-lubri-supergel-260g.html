@@ -1609,6 +1609,10 @@
     .gl-rotulo-txt q { display: block; quotes: none; color: #b0242b; font-family: "Montserrat", sans-serif; font-size: 14px; font-weight: 700; }
     .gl-rotulo-txt span { display: block; margin-top: 2px; color: #617581; font-size: 13px; line-height: 1.5; }
 
+    /* Cartão do rótulo: acompanha o scroll ao lado da lista de características, em vez de ficar centrado com espaço vazio por cima */
+    .gl-sticky { position: sticky; top: calc(var(--header-now, 90px) + var(--search-h, 0px) + var(--subnav-h, 45px) + 24px); align-self: start; align-content: start; }
+    @media (max-width: 820px) { .gl-sticky { position: static; } }
+
     /* Escala de pH */
     .gl-ph { margin: 40px 0 0; padding: 28px 28px 20px; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 22px; background: #0d1b30; }
     .gl-ph svg { display: block; width: 100%; height: auto; }
@@ -2239,7 +2243,7 @@
             </div>
           </div>
 
-          <div class="nt-media es-media r20-reveal">
+          <div class="nt-media es-media gl-sticky r20-reveal">
             <div class="es-photo gl-rotulo">
               <figure class="gl-rotulo-foto">
                 <img src="images/products/ceracarta-lubri-supergel-260g.jpg" alt="Frasco de 260 g do Lubri Supergel com o rótulo em inglês" width="176" height="439" loading="lazy">
