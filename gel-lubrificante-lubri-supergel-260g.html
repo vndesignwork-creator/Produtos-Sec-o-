@@ -1606,8 +1606,8 @@
     .gl-rotulo-txt ul { margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
     .gl-rotulo-txt li { padding: 10px 0 0; border-top: 1px solid var(--line); }
     .gl-rotulo-txt li:first-child { border-top: 0; padding-top: 0; }
-    .gl-rotulo-txt q { display: block; quotes: none; color: #b0242b; font-family: "Montserrat", sans-serif; font-size: 14px; font-weight: 700; }
-    .gl-rotulo-txt span { display: block; margin-top: 2px; color: #617581; font-size: 13px; line-height: 1.5; }
+    .gl-rotulo-txt strong { display: block; color: #b0242b; font-family: "Montserrat", sans-serif; font-size: 14px; font-weight: 700; line-height: 1.4; }
+    .gl-rotulo-txt q { display: block; margin-top: 2px; quotes: "“" "”"; color: #617581; font-size: 13px; font-style: italic; line-height: 1.5; }
 
     /* Cartão do rótulo: acompanha o scroll ao lado da lista de características, em vez de ficar centrado com espaço vazio por cima */
     .gl-sticky { position: sticky; top: calc(var(--header-now, 90px) + var(--search-h, 0px) + var(--subnav-h, 45px) + 24px); align-self: start; align-content: start; }
@@ -2251,10 +2251,10 @@
               <div class="gl-rotulo-txt">
                 <h3>O que diz o rótulo</h3>
                 <ul>
-                  <li><q>Completely water soluble</q><span>Completamente hidrossolúvel</span></li>
-                  <li><q>For professional use</q><span>Para uso profissional</span></li>
-                  <li><q>Non irritating, non corrosive, non abrasive, salt free</q><span>Não irritante, não corrosivo, não abrasivo, sem sal</span></li>
-                  <li><q>Dermatologically tested</q><span>Testado dermatologicamente</span></li>
+                  <li><strong>Completamente hidrossolúvel</strong><q lang="en">Completely water soluble</q></li>
+                  <li><strong>Para uso profissional</strong><q lang="en">For professional use</q></li>
+                  <li><strong>Não irritante, não corrosivo, não abrasivo, sem sal</strong><q lang="en">Non irritating, non corrosive, non abrasive, salt free</q></li>
+                  <li><strong>Testado dermatologicamente</strong><q lang="en">Dermatologically tested</q></li>
                 </ul>
               </div>
             </div>
