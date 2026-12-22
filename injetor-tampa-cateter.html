@@ -8,11 +8,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Speculum | Injetor Tampa cateter para histerossonografia</title>
+  <title>Speculum | Cateteres para histerossonografia: Tampa, CH 7,5 e CH 4,5 deslizante</title>
 
   <meta
     name="description"
-    content="Cateter Tampa de 5 Fr e 33 cm, com bainha introdutora e marcador a 7 cm, para instilar soro na cavidade uterina na histerossonografia. Sem balão, estéril, uso único, caixa de 20 (Ref. CP0612005)."
+    content="Três cateteres para histerossonografia: Tampa de 5 Fr com bainha e sem balão (CP0612005), CH 7,5 com cone de espuma de 25 mm (PM2010733) e CH 4,5 deslizante (PM2020733). Estéreis, de uso único e sem látex."
   >
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1530,7 +1530,7 @@
     }
 
     /* ---- Injetor Tampa cateter (tc-*) ---- */
-    #root .tc-hero h1 { font-size: clamp(42px, 5.2vw, 70px) !important; }
+    #root .tc-hero h1 { font-size: clamp(38px, 4.3vw, 58px) !important; }
     .tc-hero .bx-hero-visual { grid-template-columns: 1fr; }
     .tc-hero .bx-hero-visual { justify-items: center; }
     .tc-hero .bx-hero-link { width: min(100%, 380px); }
@@ -1569,17 +1569,70 @@
     .ip-step p { margin: 0; color: #617581; font-size: 14px; line-height: 1.6; }
     .ip-nota { margin: 22px 0 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
 
-    /* Outros cateteres (Prince Medical) e comparação */
-    .tc-alt-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 19px; margin-top: 40px; }
-    .tc-alt { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: #ffffff; box-shadow: var(--shadow); }
-    .tc-alt-img { padding: 22px 28px; border-bottom: 1px solid var(--line); background: #ffffff; }
-    #root .tc-alt-img img { display: block; width: 100%; height: 230px; object-fit: contain; padding: 0; border-radius: 0; box-shadow: none; background: #ffffff; }
-    .tc-alt-body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 24px 28px 26px; }
-    .tc-alt-ref { color: #00527f; font-size: 13px; font-weight: 700; }
-    .tc-alt h3 { margin: 6px 0 8px; font-family: "Montserrat", sans-serif; font-size: 21px; color: var(--text); }
-    .tc-alt p { margin: 0 0 16px; color: #617581; font-size: 14px; line-height: 1.65; }
-    #root .tc-alt-link { margin-top: auto; color: #00527f; font-size: 14px; font-weight: 700; }
-    #root .tc-alt-link:hover, #root .tc-comp-nota a { text-decoration: underline; }
+    /* Três cateteres ao mesmo nível: hero, secções iguais e "como se usa" */
+    .tc-trio { display: grid; gap: 14px; align-self: center; padding: 40px 0; }
+    .tc-trio-card { display: grid; grid-template-columns: 46% 1fr; align-items: center; gap: 20px; padding: 14px 20px 14px 14px; border-radius: 18px; background: #ffffff; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35); text-decoration: none; transition: transform .2s ease; }
+    .tc-trio-card:hover { transform: translateY(-3px); }
+    .tc-trio-card:focus-visible { outline: 3px solid #5fd3f0; outline-offset: 3px; }
+    #root .tc-trio-card img { display: block; width: 100%; height: 132px; object-fit: contain; padding: 0; border-radius: 0; box-shadow: none; background: #ffffff; }
+    #root .tc-comp thead th span { margin: 3px 0 0 !important; }
+    .tc-trio-txt small, .tc-alt-ref { font-family: "Plus Jakarta Sans", Arial, sans-serif; color: #00527f; font-size: 13px; font-weight: 700; }
+    .tc-trio-txt strong { display: block; margin: 4px 0 5px; color: var(--text); font-family: "Montserrat", sans-serif; font-size: 19px; line-height: 1.2; }
+    .tc-trio-txt > span { display: block; color: #617581; font-size: 14px; line-height: 1.5; }
+    .tc-prod { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 55px; align-items: center; }
+    .tc-gal { display: grid; gap: 12px; }
+    .tc-gal figure { overflow: hidden; margin: 0; border: 1px solid var(--line); border-radius: 18px; background: #ffffff; }
+    .tc-gal-det { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .tc-gal-det figure { border-radius: 14px; }
+    #root .tc-gal img { display: block; margin: 0 !important; width: 100%; height: auto; padding: 0; border-radius: 0; box-shadow: none; background: transparent; }
+    #root .tc-gal-main img { aspect-ratio: 4 / 3; object-fit: contain; }
+    #root .tc-gal-det img { aspect-ratio: 3 / 2; object-fit: cover; }
+    .tc-bege .tc-gal-main { background: #ece9e3; }
+    #root .tc-gal figcaption { margin: 0 !important; padding: 9px 12px 11px; border-top: 1px solid var(--line); background: #ffffff; color: #00527f; font-size: 13px; font-weight: 700; line-height: 1.35; }
+    .tc-prod .r20-title { font-size: clamp(30px, 3.3vw, 44px); }
+    .tc-prod-ref { margin: 14px 0 0; color: #00527f; font-size: 14px; font-weight: 700; }
+    #root .tc-prod-link { display: inline-block; margin-top: 20px; color: #00527f; font-size: 15px; font-weight: 700; }
+    #root .tc-prod-link:hover, #root .tc-comp-nota a { text-decoration: underline; }
+    .tc-num { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; border: 1px solid var(--line); border-radius: 18px; background: #ffffff; box-shadow: var(--shadow); }
+    .tc-num > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding: 20px 24px; border-inline-start: 1px solid var(--line); }
+    .tc-num > div:first-child { border-inline-start: 0; }
+    .tc-num dd { margin: 0; color: #00527f; font-family: "Montserrat", sans-serif; font-size: 27px; font-weight: 800; line-height: 1.1; }
+    .tc-num dt { margin: 6px 0 0; color: #617581; font-size: 14px; font-weight: 400; line-height: 1.4; }
+    .tc-feat { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
+    .tc-feat h3 { margin: 12px 0 6px; color: var(--text); font-family: "Montserrat", sans-serif; font-size: 17px; }
+    .tc-feat p { margin: 0; color: #617581; font-size: 14px; line-height: 1.65; }
+    .tc-uso3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px; margin-top: 40px; }
+    .tc-uso-col { display: flex; flex-direction: column; padding: 26px 28px; border: 1px solid var(--line); border-radius: 18px; background: #ffffff; box-shadow: var(--shadow); }
+    .tc-uso-col h3 { margin: 6px 0 18px; color: var(--text); font-family: "Montserrat", sans-serif; font-size: 20px; }
+    .tc-uso-col ol { display: grid; gap: 15px; margin: 0 0 22px; padding: 0; list-style: none; counter-reset: passo; }
+    .tc-uso-col li { position: relative; padding-inline-start: 42px; color: #617581; font-size: 14px; line-height: 1.6; counter-increment: passo; }
+    .tc-uso-col li::before { content: counter(passo); position: absolute; inset-inline-start: 0; inset-block-start: 0; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #00527f; color: #ffffff; font-size: 14px; font-weight: 700; }
+    .tc-uso-col li strong { display: block; color: var(--text); font-size: 15px; }
+    .tc-uso-col > p { margin: auto 0 0; padding-top: 16px; border-top: 1px solid var(--line); color: #617581; font-size: 13px; line-height: 1.6; }
+    .tc-docs3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px; margin-top: 19px; }
+    #root .tc-comp thead th { vertical-align: bottom; }
+    #root .tc-comp thead th img { display: block; width: 100%; height: 96px; margin: 0 0 12px !important; object-fit: contain; object-position: left center; padding: 0; border-radius: 0; box-shadow: none; background: #ffffff; }
+    @media (max-width: 1100px) {
+      .tc-feat { grid-template-columns: 1fr 1fr; }
+      .tc-uso3, .tc-docs3 { grid-template-columns: 1fr; }
+      .tc-prod { gap: 28px 32px; }
+    }
+    @media (max-width: 820px) {
+      .tc-prod { grid-template-columns: 1fr; }
+      .tc-trio { padding: 0 0 48px; }
+    }
+    @media (max-width: 620px) {
+      .tc-num { grid-template-columns: 1fr 1fr; }
+      .tc-num > div { padding: 16px 18px; }
+      .tc-num > div:nth-child(3) { border-inline-start: 0; }
+      .tc-num > div:nth-child(n+3) { border-top: 1px solid var(--line); }
+      .tc-trio-card { gap: 14px; padding: 12px; }
+      #root .tc-trio-card img { height: 104px; }
+      .tc-trio-txt strong { font-size: 16px; }
+    }
+    @media (max-width: 480px) { .tc-feat { grid-template-columns: 1fr; gap: 22px; } .tc-gal-det { gap: 8px; } #root .tc-gal figcaption { padding: 8px; font-size: 12px; } }
+    @media (prefers-reduced-motion: reduce) { .tc-trio-card { transition: none; } .tc-trio-card:hover { transform: none; } }
+
     .tc-comp { margin-top: 19px; }
     .tc-comp-scroll { overflow-x: auto; }
     #root .tc-comp table { min-width: 720px; table-layout: fixed; }
@@ -1589,7 +1642,6 @@
     #root .tc-comp tbody tr:first-child th, #root .tc-comp tbody tr:first-child td { border-top: 1px solid var(--line); }
     .tc-comp-nota { margin: 16px 0 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
     #root .tc-comp-nota a { color: #00527f; font-weight: 700; }
-    @media (max-width: 820px) { .tc-alt-grid { grid-template-columns: 1fr; } }
 
     /* Coluna direita da ficha técnica */
     .ip-spec-col { display: flex; flex-direction: column; gap: 19px; }
@@ -1909,6 +1961,33 @@
       <rect class="nt-i-w" x="14" y="29" width="20" height="3" rx="1.5"/>
       <rect class="nt-i-w" x="14" y="36" width="13" height="3" rx="1.5"/>
     </symbol>
+    <!-- cateteres com cone de espuma -->
+    <symbol id="tc-i-cone" viewBox="0 0 48 48">
+      <rect class="nt-i-l" x="1" y="21" width="16" height="6" rx="3"/>
+      <rect class="nt-i-l" x="32" y="19.5" width="15" height="9" rx="2"/>
+      <path class="nt-i-d" d="M10 19 L30 7 Q36 5 36 11 V37 Q36 43 30 41 L10 29 Z"/>
+      <circle class="nt-i-w" cx="29" cy="16" r="2"/><circle class="nt-i-w" cx="22" cy="22" r="2"/><circle class="nt-i-w" cx="29" cy="26" r="2"/><circle class="nt-i-w" cx="22" cy="30" r="1.6"/><circle class="nt-i-w" cx="30" cy="35" r="1.6"/>
+    </symbol>
+    <symbol id="tc-i-handle" viewBox="0 0 48 48">
+      <g transform="rotate(-35 24 24)">
+        <rect class="nt-i-l" x="-4" y="21.5" width="56" height="5" rx="2.5"/>
+        <rect class="nt-i-d" x="6" y="17" width="36" height="14" rx="5"/>
+        <rect class="nt-i-w" x="11" y="21" width="26" height="2.6" rx="1.3"/>
+      </g>
+    </symbol>
+    <symbol id="tc-i-tap" viewBox="0 0 48 48">
+      <rect class="nt-i-l" x="1" y="24" width="46" height="10" rx="3"/>
+      <rect class="nt-i-d" x="15" y="18" width="18" height="24" rx="4"/>
+      <rect class="nt-i-d" x="21" y="10" width="6" height="10"/>
+      <rect class="nt-i-d" x="8" y="5" width="32" height="8" rx="4"/>
+      <circle class="nt-i-w" cx="24" cy="29" r="4"/>
+    </symbol>
+    <symbol id="tc-i-slide" viewBox="0 0 48 48">
+      <rect class="nt-i-l" x="2" y="28" width="44" height="6" rx="3"/>
+      <rect class="nt-i-d" x="20" y="22" width="26" height="18" rx="5"/>
+      <rect class="nt-i-w" x="25" y="29.7" width="16" height="2.6" rx="1.3"/>
+      <path class="nt-i-d" d="M4 13 L14 5 V10 H32 V16 H14 V21 Z"/>
+    </symbol>
   </defs>
 </svg>
 
@@ -1998,11 +2077,12 @@
       <div class="r20-container">
         <a class="eco-voltar" href="https://www.speculum.pt/pt/produtos/grupo=%5B549-histerossonografia%5D-especialidade=%5B29-ecografia%5D-categoria=%5B1-consumiveis%5D">← Histerossonografia</a>
         <a href="#tcHero">Visão Geral</a>
-        <a href="#tcCaracteristicas">Características</a>
-        <a href="#tcAnatomia">O cateter</a>
+        <a href="#tcTampa">Tampa</a>
+        <a href="#tcGrande">CH 7,5</a>
+        <a href="#tcDeslizante">CH 4,5 deslizante</a>
+        <a href="#tcComparar">Comparar</a>
         <a href="#tcUtilizacao">Como se usa</a>
         <a href="#tcEspecificacoes">Especificações</a>
-        <a href="#tcOutros">Outros cateteres</a>
       </div>
     </nav>
 
@@ -2015,185 +2095,239 @@
             <span class="r20-pill">Consumíveis · Ecografia · Histerossonografia</span>
 
             <h1>
-              Injetor Tampa cateter
-              <span>Soro na cavidade uterina, sem balão.</span>
+              Cateteres para histerossonografia
+              <span>Três modelos para injetar soro na cavidade uterina.</span>
             </h1>
 
             <p>
-              Cateter de 5 French, transparente e flexível, com bainha introdutora, para instilar
-              soro fisiológico na cavidade uterina durante a histerossonografia. É fino o
-              suficiente para ficar ao lado da sonda transvaginal e, por não ter balão, é indicado
-              para canais cervicais estenóticos.
+              Um cateter fino com bainha e sem balão, ou um cateter rígido com cone de espuma que
+              veda o colo, fixo ou deslizante. Os três são estéreis, de uso único e sem látex.
             </p>
 
             <div class="r20-actions">
-              <a class="r20-btn r20-btn-primary" href="https://www.speculum.pt/pt/contactos">Pedir informação</a>
-              <a class="r20-btn r20-btn-outline" href="#tcUtilizacao">Como se usa</a>
-            </div>
-
-            <div class="r20-hero-stats">
-              <div class="r20-hero-stat">
-                <strong>5 Fr</strong>
-                <span>Calibre do cateter</span>
-              </div>
-              <div class="r20-hero-stat">
-                <strong>33 cm</strong>
-                <span>Comprimento</span>
-              </div>
-              <div class="r20-hero-stat">
-                <strong>7 cm</strong>
-                <span>Marcador de posição a partir da ponta</span>
-              </div>
-              <div class="r20-hero-stat">
-                <strong>20</strong>
-                <span>Conjuntos estéreis por caixa</span>
-              </div>
+              <a class="r20-btn r20-btn-primary" href="#tcComparar">Comparar os três</a>
+              <a class="r20-btn r20-btn-outline" href="https://www.speculum.pt/pt/contactos">Pedir informação</a>
             </div>
           </div>
 
-          <div class="bx-hero-visual es-hero-visual r20-reveal visible">
-            <a class="bx-hero-link es-hero-main" href="#tcAnatomia" aria-label="Ver o esquema do cateter Tampa com as medidas">
-              <figure class="tc-foto">
-                <img src="images/products/coopersurgical-tampa-catalogo.jpg" alt="Cateter Tampa: conector no topo, bainha introdutora transparente com rebordo na ponta e cateter fino e curvo com a banda do marcador" width="655" height="999">
-                <figcaption>Tampa · CooperSurgical</figcaption>
-              </figure>
+          <div class="tc-trio r20-reveal visible">
+            <a class="tc-trio-card" href="#tcTampa">
+              <img src="images/products/coopersurgical-tampa-branco.jpg" alt="" width="440" height="402">
+              <span class="tc-trio-txt"><small>Ref. CP0612005</small><strong>Tampa</strong><span>5 Fr, com bainha e sem balão</span></span>
+            </a>
+            <a class="tc-trio-card" href="#tcGrande">
+              <img src="images/products/prince-pm-care-1v-ps2010733.jpg" alt="" width="871" height="420">
+              <span class="tc-trio-txt"><small>Ref. PM2010733</small><strong>Cateter CH 7,5</strong><span>Rígido, com cone de 25 mm</span></span>
+            </a>
+            <a class="tc-trio-card" href="#tcDeslizante">
+              <img src="images/products/prince-pm-care-1v-ps2020733.jpg" alt="" width="907" height="483">
+              <span class="tc-trio-txt"><small>Ref. PM2020733</small><strong>Cateter CH 4,5 deslizante</strong><span>Rígido, com cateter que avança</span></span>
             </a>
           </div>
         </div>
       </section>
 
-      <!-- CARACTERÍSTICAS -->
-      <section id="tcCaracteristicas" class="r20-section">
-        <div class="r20-container r20-grid-2">
-          <div class="r20-reveal">
-            <span class="r20-kicker">Características</span>
-            <h2 class="r20-title">Pensado para a histerossonografia.</h2>
-
-            <p class="r20-lead">
-              O Tampa é um cateter fino com uma bainha por fora. A ponta arredondada da bainha
-              apoia-se no orifício externo do colo; mantendo-a imóvel, o cateter avança sozinho pelo
-              canal cervical até bem dentro da cavidade uterina, e o soro é injetado enquanto se
-              observa a distensão na ecografia.
-            </p>
-
-            <div class="r20-feature-list">
-              <div class="r20-feature">
-                <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-sheath"/></svg></div>
-                <div>
-                  <h3>Bainha introdutora</h3>
-                  <p>A ponta arredondada encosta suavemente ao orifício externo do colo e guia a entrada do cateter, com trauma mínimo.</p>
-                </div>
-              </div>
-
-              <div class="r20-feature">
-                <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-mark"/></svg></div>
-                <div>
-                  <h3>Marcador a 7 cm</h3>
-                  <p>Uma banda a 7 cm da ponta serve de referência: com ela no orifício externo do colo, ou perto dele, a ponta está bem dentro da cavidade uterina.</p>
-                </div>
-              </div>
-
-              <div class="r20-feature">
-                <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-probe"/></svg></div>
-                <div>
-                  <h3>Fino e flexível</h3>
-                  <p>Com 5 French, o cateter coloca-se facilmente ao lado da sonda transvaginal.</p>
-                </div>
-              </div>
-
-              <div class="r20-feature">
-                <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-noballoon"/></svg></div>
-                <div>
-                  <h3>Sem balão</h3>
-                  <p>Não há balão para insuflar nem esvaziar. O fabricante indica-o para mulheres pós-menopáusicas com canal cervical estenótico e para muitas nulíparas.</p>
-                </div>
-              </div>
-
-              <div class="r20-feature">
-                <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#kc-i-sterile"/></svg></div>
-                <div>
-                  <h3>Estéril, de uso único e sem látex</h3>
-                  <p>Esterilizado por irradiação. Não se reutiliza, reprocessa nem reesteriliza, e não é fabricado com látex de borracha natural.</p>
-                </div>
-              </div>
+      <!-- TAMPA -->
+      <section id="tcTampa" class="r20-section">
+        <div class="r20-container tc-prod tc-bege">
+          <div class="tc-gal r20-reveal">
+            <figure class="tc-gal-main"><img src="images/products/coopersurgical-tampa-folheto.jpg" alt="Cateter Tampa inteiro: conector âmbar, bainha introdutora transparente e cateter fino e curvo com a banda escura do marcador" width="971" height="726" loading="lazy"></figure>
+            <div class="tc-gal-det">
+              <figure><img src="images/products/coopersurgical-tampa-conector.jpg" alt="" width="480" height="320" loading="lazy"><figcaption>Conector Luer-lock</figcaption></figure>
+              <figure><img src="images/products/coopersurgical-tampa-bainha.jpg" alt="" width="480" height="320" loading="lazy"><figcaption>Ponta da bainha</figcaption></figure>
+              <figure><img src="images/products/coopersurgical-tampa-marcador.jpg" alt="" width="480" height="320" loading="lazy"><figcaption>Marcador a 7 cm</figcaption></figure>
             </div>
           </div>
 
-          <div class="nt-media tc-media r20-reveal">
-            <figure class="es-photo tc-photo tc-photo-main">
-              <img src="images/products/coopersurgical-tampa-folheto.jpg" alt="Cateter Tampa: conector âmbar, bainha introdutora transparente e cateter fino e curvo com a banda escura do marcador perto da ponta" width="971" height="726" loading="lazy">
-            </figure>
-            <figure class="es-photo tc-photo tc-photo-det">
-              <img src="images/products/coopersurgical-tampa-ponta.jpg" alt="Pormenor da parte curva do cateter Tampa com a banda escura do marcador" width="400" height="399" loading="lazy">
-            </figure>
-            <p class="nt-caption">Em cima, o cateter com a bainha e o conector (folheto CooperSurgical). Em baixo, a banda escura do marcador a 7 cm da ponta (catálogo CooperSurgical).</p>
+          <div class="tc-prod-txt r20-reveal">
+            <span class="r20-kicker">Tampa</span>
+            <h2 class="r20-title">Sem balão, guiado por uma bainha.</h2>
+            <p class="tc-prod-ref">Ref. CP0612005 · CooperSurgical</p>
+            <p class="r20-lead">Cateter fino e flexível com uma bainha por fora. A ponta arredondada da bainha apoia-se no orifício externo do colo e só o cateter avança pelo canal cervical, até bem dentro da cavidade uterina.</p>
+            <a class="tc-prod-link" href="https://www.speculum.pt/pt/produtos/549-histerossonografia/45619-injetor-tampa-cateter">Ver no speculum.pt →</a>
+          </div>
+
+          <dl class="tc-num r20-reveal">
+            <div><dt>≈ 1,7 mm de diâmetro</dt><dd>5 Fr</dd></div>
+            <div><dt>de comprimento</dt><dd>33 cm</dd></div>
+            <div><dt>marcador, a contar da ponta</dt><dd>7 cm</dd></div>
+            <div><dt>unidades por caixa</dt><dd>20</dd></div>
+          </dl>
+
+          <div class="tc-feat r20-reveal">
+            <div>
+              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-sheath"/></svg></div>
+              <h3>Bainha introdutora</h3>
+              <p>Encosta suavemente ao orifício externo do colo e guia a entrada do cateter, com trauma mínimo.</p>
+            </div>
+            <div>
+              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-mark"/></svg></div>
+              <h3>Marcador a 7 cm</h3>
+              <p>Com a banda no orifício externo do colo, ou perto dele, a ponta está bem dentro da cavidade uterina.</p>
+            </div>
+            <div>
+              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-noballoon"/></svg></div>
+              <h3>Sem balão</h3>
+              <p>Segundo o fabricante, é ideal para mulheres pós-menopáusicas com canal cervical estenótico e serve também muitas nulíparas.</p>
+            </div>
+            <div>
+              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-probe"/></svg></div>
+              <h3>Fino e flexível</h3>
+              <p>Coloca-se facilmente ao lado da sonda transvaginal.</p>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- O CATETER -->
-      <section id="tcAnatomia" class="r20-section r20-dark">
+      <!-- CATETER CH 7,5 -->
+      <section id="tcGrande" class="r20-section r20-soft">
+        <div class="r20-container tc-prod">
+          <div class="tc-gal r20-reveal">
+            <figure class="tc-gal-main"><img src="images/products/prince-pm-care-1v-ps2010733.jpg" alt="Cateter PM2010733 inteiro: torneira, cateter transparente, cabo rígido verde e cone de espuma azul grande" width="871" height="420" loading="lazy"></figure>
+            <div class="tc-gal-det">
+              <figure><img src="images/products/prince-ps2010733-torneira.jpg" alt="" width="480" height="320" loading="lazy"><figcaption>Torneira de uma via</figcaption></figure>
+              <figure><img src="images/products/prince-ps2010733-cabo.jpg" alt="" width="480" height="320" loading="lazy"><figcaption>Cabo rígido</figcaption></figure>
+              <figure><img src="images/products/prince-ps2010733-cone.jpg" alt="" width="480" height="320" loading="lazy"><figcaption>Cone de 25 mm</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="tc-prod-txt r20-reveal">
+            <span class="r20-kicker">Cateter CH 7,5</span>
+            <h2 class="r20-title">Rígido, com o cone de espuma maior.</h2>
+            <p class="tc-prod-ref">Ref. PM2010733 · Prince Medical</p>
+            <p class="r20-lead">Cateter transparente num cabo rígido, com um cone de espuma de 25 mm. O cone encosta ao colo do útero e garante a estanquidade durante o exame. Serve para histerossonografia e para histerografia.</p>
+            <a class="tc-prod-link" href="https://www.speculum.pt/pt/produtos/546-histerossonografia/52222-cateter-histerossonogch75-dia245mm33cm">Ver no speculum.pt →</a>
+          </div>
+
+          <dl class="tc-num r20-reveal">
+            <div><dt>2,45 mm de diâmetro</dt><dd>CH 7,5</dd></div>
+            <div><dt>de comprimento</dt><dd>33 cm</dd></div>
+            <div><dt>cone de espuma</dt><dd>25 mm</dd></div>
+            <div><dt>unidades por caixa</dt><dd>5</dd></div>
+          </dl>
+
+          <div class="tc-feat r20-reveal">
+            <div>
+              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-cone"/></svg></div>
+              <h3>Cone de espuma de 25 mm</h3>
+              <p>O maior dos dois cones. Encostado ao colo, veda-o enquanto se injeta.</p>
+            </div>
+            <div>
+              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-handle"/></svg></div>
+              <h3>Cabo rígido</h3>
+              <p>Em poliéster. Segundo o fabricante, torna a manipulação fácil e a inserção atraumática.</p>
+            </div>
+            <div>
+              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-tap"/></svg></div>
+              <h3>Torneira de uma via</h3>
+              <p>Já vem fixa no cateter, para abrir e fechar a passagem do líquido.</p>
+            </div>
+            <div>
+              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-uterus"/></svg></div>
+              <h3>Dois exames</h3>
+              <p>Indicado para histerossonografia e para histerografia.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATETER CH 4,5 DESLIZANTE -->
+      <section id="tcDeslizante" class="r20-section">
+        <div class="r20-container tc-prod">
+          <div class="tc-gal r20-reveal">
+            <figure class="tc-gal-main"><img src="images/products/prince-pm-care-1v-ps2020733.jpg" alt="Cateter PM2020733 inteiro: torneira, cateter transparente, porca estriada, cabo rígido azul e cone de espuma" width="907" height="483" loading="lazy"></figure>
+            <div class="tc-gal-det">
+              <figure><img src="images/products/prince-ps2020733-torneira.jpg" alt="" width="480" height="320" loading="lazy"><figcaption>Torneira de uma via</figcaption></figure>
+              <figure><img src="images/products/prince-ps2020733-porca.jpg" alt="" width="480" height="320" loading="lazy"><figcaption>Porca estriada</figcaption></figure>
+              <figure><img src="images/products/prince-ps2020733-cone.jpg" alt="" width="480" height="320" loading="lazy"><figcaption>Cone de 15 mm</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="tc-prod-txt r20-reveal">
+            <span class="r20-kicker">Cateter CH 4,5 deslizante</span>
+            <h2 class="r20-title">O mais fino, e avança no útero.</h2>
+            <p class="tc-prod-ref">Ref. PM2020733 · Prince Medical</p>
+            <p class="r20-lead">O cateter desliza dentro do cabo rígido: com o cone de espuma encostado ao colo, avança mais alto na cavidade uterina para a injeção. Serve para histerossonografia e para histerografia.</p>
+            <a class="tc-prod-link" href="https://www.speculum.pt/pt/contactos">Pedir informação →</a>
+          </div>
+
+          <dl class="tc-num r20-reveal">
+            <div><dt>1,5 mm de diâmetro</dt><dd>CH 4,5</dd></div>
+            <div><dt>de comprimento</dt><dd>34 cm</dd></div>
+            <div><dt>cone de espuma</dt><dd>15 mm</dd></div>
+            <div><dt>unidades por caixa</dt><dd>5</dd></div>
+          </dl>
+
+          <div class="tc-feat r20-reveal">
+            <div>
+              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-slide"/></svg></div>
+              <h3>Cateter deslizante</h3>
+              <p>Permite levar a ponta mais acima na cavidade uterina antes de injetar.</p>
+            </div>
+            <div>
+              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-cone"/></svg></div>
+              <h3>Cone de espuma de 15 mm</h3>
+              <p>Encosta ao colo e garante a estanquidade durante o exame.</p>
+            </div>
+            <div>
+              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-handle"/></svg></div>
+              <h3>Cabo rígido</h3>
+              <p>Em poliéster, com porca estriada. Segundo o fabricante, a manipulação é fácil e a inserção atraumática.</p>
+            </div>
+            <div>
+              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-tap"/></svg></div>
+              <h3>Torneira de uma via</h3>
+              <p>Já vem fixa no cateter, para abrir e fechar a passagem do líquido.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPARAR -->
+      <section id="tcComparar" class="r20-section r20-dark">
         <div class="r20-container">
           <div class="r20-software-heading r20-reveal">
-            <h2 class="r20-title">O cateter, ponta a ponta.</h2>
+            <h2 class="r20-title">Os três, lado a lado.</h2>
             <p class="r20-lead">
-              Cateter de lúmen único com conector Luer-lock, para ligar diretamente a seringa do
-              soro. A bainha desliza por fora do cateter.
+              O que muda de um para o outro é o diâmetro, a forma de vedar o colo e o modo como o
+              cateter avança.
             </p>
           </div>
 
           <figure class="tc-esquema r20-reveal">
-            <svg viewBox="0 0 1000 230" role="img" aria-labelledby="tcEsquemaTit">
-              <title id="tcEsquemaTit">Esquema do cateter Tampa: 33 cm de comprimento, 5 French, marcador a 7 cm da ponta distal, bainha introdutora com ponta arredondada e conector Luer-lock</title>
-              <!-- cota total -->
-              <path d="M80 40 H840 M80 30 V50 M840 30 V50" stroke="#5f7d92" stroke-width="1.5" fill="none"/>
-              <rect x="415" y="24" width="90" height="30" rx="6" fill="#0d1b30"/>
-              <text x="460" y="45" text-anchor="middle" class="tc-svg-num">33 cm</text>
-              <!-- cateter -->
-              <rect x="80" y="106" width="764" height="8" rx="4" fill="#9eb6ca"/>
-              <!-- bainha introdutora -->
-              <rect x="420" y="99" width="368" height="22" rx="6" fill="rgba(18,220,255,0.10)" stroke="#12dcff" stroke-width="1.5"/>
-              <rect x="413" y="94" width="11" height="32" rx="5" fill="#12dcff" opacity="0.55"/>
-              <!-- conector luer-lock -->
-              <rect x="844" y="97" width="48" height="26" rx="4" fill="#ffffff"/>
-              <path d="M854 103 V117 M862 103 V117 M870 103 V117 M878 103 V117" stroke="#0d1b30" stroke-width="2"/>
-              <rect x="890" y="88" width="10" height="44" rx="3" fill="#ffffff"/>
-              <!-- marcador -->
-              <rect x="238" y="100" width="7" height="20" rx="2" fill="#12dcff"/>
-              <!-- cota do marcador -->
-              <path d="M80 160 H241 M80 150 V170 M241 150 V170" stroke="#12dcff" stroke-width="1.5" fill="none"/>
-              <text x="160" y="190" text-anchor="middle" class="tc-svg-num">7 cm</text>
-              <text x="160" y="210" text-anchor="middle" class="tc-svg-txt">marcador</text>
-              <!-- calibre -->
-              <path d="M330 104 V76" stroke="#5f7d92" stroke-width="1.5"/>
-              <text x="338" y="82" class="tc-svg-num">5 Fr</text>
-              <text x="382" y="82" class="tc-svg-txt">≈ 1,7 mm</text>
-              <!-- legendas -->
-              <text x="80" y="88" text-anchor="start" class="tc-svg-txt">Ponta distal</text>
-              <text x="604" y="155" text-anchor="middle" class="tc-svg-txt">Bainha introdutora</text>
-              <text x="604" y="174" text-anchor="middle" class="tc-svg-txt" opacity="0.7">ponta arredondada, apoia-se no orifício externo</text>
-              <text x="872" y="155" text-anchor="middle" class="tc-svg-txt">Luer-lock</text>
-            </svg>
-            <figcaption>Esquema ilustrativo, sem escala rigorosa. A bainha está desenhada recuada para mostrar o cateter; na preparação, a ponta do cateter fica apenas 0,5 a 1 cm à frente da bainha.</figcaption>
-          </figure>
+            <svg viewBox="0 0 1000 620" role="img" aria-labelledby="tcEsquemaTit">
+              <title id="tcEsquemaTit">Esquema dos três cateteres com a ponta à esquerda. Tampa: 33 cm, 5 Fr, marcador a 7 cm e bainha. CH 7,5: 33 cm, cone de 25 mm e cabo rígido. CH 4,5 deslizante: 34 cm, cone de 15 mm, cabo rígido e porca.</title>
+              <text x="80" y="24" text-anchor="start" class="tc-svg-num">Tampa · 5 Fr</text>
+              <path d="M80 52 H839 M80 44 V60 M839 44 V60" stroke="#5f7d92" stroke-width="1.5" fill="none"/><rect x="414.5" y="37" width="90" height="30" fill="#0d1b30"/><text x="459.5" y="57" text-anchor="middle" class="tc-svg-num">33 cm</text>
+              <rect x="80" y="96" width="764" height="6" rx="3" fill="#9eb6ca"/>
+              <rect x="420" y="88" width="368" height="22" rx="6" fill="rgba(18,220,255,0.10)" stroke="#12dcff" stroke-width="1.5"/>
+              <rect x="413" y="83" width="11" height="32" rx="5" fill="#12dcff"/>
+              <rect x="844" y="86" width="48" height="26" rx="4" fill="#ffffff"/><rect x="890" y="77" width="10" height="44" rx="3" fill="#ffffff"/>
+              <rect x="238" y="89" width="7" height="20" rx="2" fill="#12dcff"/>
+              <text x="241" y="138" text-anchor="middle" class="tc-svg-txt">Marcador a 7 cm</text><text x="604" y="138" text-anchor="middle" class="tc-svg-txt">Bainha introdutora</text><text x="872" y="146" text-anchor="middle" class="tc-svg-txt">Luer-lock</text>
+              <path d="M40 178 H960" stroke="rgba(255,255,255,0.10)"/>
 
-          <div class="nt-benefit-grid es-benefit-grid">
-            <article class="r20-software-card r20-reveal">
-              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-cervix"/></svg></div>
-              <h3>Colo estenótico</h3>
-              <p class="r20-software-summary">Segundo o fabricante, a configuração sem balão é ideal para mulheres pós-menopáusicas com canal cervical estenótico.</p>
-            </article>
-            <article class="r20-software-card r20-reveal">
-              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-nulli"/></svg></div>
-              <h3>Nulíparas</h3>
-              <p class="r20-software-summary">A mesma configuração serve também muitas doentes nulíparas.</p>
-            </article>
-            <article class="r20-software-card r20-reveal">
-              <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#tc-i-uterus"/></svg></div>
-              <h3>3 a 20 ml de soro</h3>
-              <p class="r20-software-summary">É normalmente o volume suficiente para um diagnóstico adequado, segundo as instruções do fabricante.</p>
-            </article>
-          </div>
+              <text x="80" y="218" text-anchor="start" class="tc-svg-num">CH 7,5</text>
+              <path d="M80 246 H839 M80 238 V254 M839 238 V254" stroke="#5f7d92" stroke-width="1.5" fill="none"/><rect x="414.5" y="231" width="90" height="30" fill="#0d1b30"/><text x="459.5" y="251" text-anchor="middle" class="tc-svg-num">33 cm</text>
+              <rect x="80" y="302" width="764" height="9" rx="4" fill="#9eb6ca"/>
+              <rect x="150" y="297" width="450" height="19" rx="6" fill="#008cc2"/>
+              <path d="M104 300.5 L150 278 Q160 278 160 286 V327 Q160 335 150 335 L104 312.5 Z" fill="#12dcff"/>
+              <rect x="840" y="297.5" width="58" height="18" rx="4" fill="#ffffff"/><rect x="862" y="284.5" width="14" height="40" rx="3" fill="#ffffff"/><rect x="850" y="278.5" width="38" height="9" rx="4" fill="#9eb6ca"/>
+              <text x="132" y="358" text-anchor="middle" class="tc-svg-txt">Cone de 25 mm</text><text x="400" y="358" text-anchor="middle" class="tc-svg-txt">Cabo rígido</text><text x="868" y="358" text-anchor="middle" class="tc-svg-txt">Torneira</text>
+              <path d="M40 388 H960" stroke="rgba(255,255,255,0.10)"/>
+
+              <text x="80" y="428" text-anchor="start" class="tc-svg-num">CH 4,5 deslizante</text>
+              <path d="M80 456 H862 M80 448 V464 M862 448 V464" stroke="#5f7d92" stroke-width="1.5" fill="none"/><rect x="426" y="441" width="90" height="30" fill="#0d1b30"/><text x="471" y="461" text-anchor="middle" class="tc-svg-num">34 cm</text>
+              <rect x="80" y="513" width="786" height="6" rx="3" fill="#9eb6ca"/>
+              <rect x="150" y="507" width="450" height="18" rx="6" fill="#008cc2"/>
+              <path d="M104 510 L150 498.5 Q160 498.5 160 506.5 V525.5 Q160 533.5 150 533.5 L104 522 Z" fill="#12dcff"/>
+              <rect x="592" y="503" width="24" height="26" rx="4" fill="#ffffff"/><rect x="620" y="503" width="24" height="26" rx="4" fill="#ffffff"/>
+              <rect x="862" y="507" width="58" height="18" rx="4" fill="#ffffff"/><rect x="884" y="494" width="14" height="40" rx="3" fill="#ffffff"/><rect x="872" y="488" width="38" height="9" rx="4" fill="#9eb6ca"/>
+              <path d="M720 546 H665 M676 538 L664 546 L676 554" stroke="#12dcff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="132" y="566" text-anchor="middle" class="tc-svg-txt">Cone de 15 mm</text><text x="380" y="566" text-anchor="middle" class="tc-svg-txt">Cabo rígido</text><text x="618" y="566" text-anchor="middle" class="tc-svg-txt">Porca</text><text x="728" y="551" text-anchor="start" class="tc-svg-txt">o cateter avança</text><text x="890" y="566" text-anchor="middle" class="tc-svg-txt">Torneira</text>
+            </svg>
+            <figcaption>Esquema ilustrativo, sem escala rigorosa, com a ponta de cada cateter à esquerda. A bainha do Tampa está desenhada recuada, para mostrar o cateter.</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -2202,56 +2336,48 @@
         <div class="r20-container">
           <div class="r20-reveal">
             <span class="r20-kicker">Como se usa</span>
-            <h2 class="r20-title">Cinco passos, sob controlo ecográfico.</h2>
+            <h2 class="r20-title">Como se coloca cada um.</h2>
             <p class="r20-lead">
-              Resumo das instruções de utilização da CooperSurgical. Prepare e posicione a doente
-              como habitualmente para a histerossonografia.
+              Resumo da informação publicada pelos fabricantes e distribuidores. Não substitui as
+              instruções de utilização.
             </p>
           </div>
 
-          <ol class="ip-steps tc-uso r20-reveal">
-            <li class="ip-step">
-              <svg aria-hidden="true"><use href="#es-i-syr"/></svg>
-              <div>
-                <h3>Encher com soro</h3>
-                <p>Encha o cateter com soro fisiológico para expulsar o ar e ajuste-o de modo que a ponta saia 0,5 a 1 cm para lá da bainha.</p>
-              </div>
-            </li>
-            <li class="ip-step">
-              <svg aria-hidden="true"><use href="#tc-i-sheath"/></svg>
-              <div>
-                <h3>Encostar a bainha ao colo</h3>
-                <p>Com a ajuda de um espéculo, coloque o conjunto de modo que a ponta arredondada da bainha toque suavemente o orifício externo do colo.</p>
-              </div>
-            </li>
-            <li class="ip-step">
-              <svg aria-hidden="true"><use href="#tc-i-mark"/></svg>
-              <div>
-                <h3>Avançar o cateter</h3>
-                <p>Segure a bainha imóvel e avance o cateter pelo canal cervical até bem dentro do útero, com a banda no orifício externo ou perto dele.</p>
-              </div>
-            </li>
-            <li class="ip-step">
-              <svg aria-hidden="true"><use href="#tc-i-probe"/></svg>
-              <div>
-                <h3>Colocar a sonda</h3>
-                <p>Retire o espéculo com cuidado e introduza a sonda transvaginal na posição adequada, ao lado do cateter.</p>
-              </div>
-            </li>
-            <li class="ip-step">
-              <svg aria-hidden="true"><use href="#tc-i-luer"/></svg>
-              <div>
-                <h3>Injetar o soro</h3>
-                <p>Com o ecógrafo ligado, injete o soro necessário e conclua o exame da forma habitual.</p>
-              </div>
-            </li>
-            <li class="tc-volume" aria-hidden="true">
-              <strong>3–20 ml</strong>
-              <span>de soro fisiológico são normalmente suficientes para o diagnóstico</span>
-            </li>
-          </ol>
-
-          <p class="ip-nota"><strong>Contraindicações:</strong> suspeita de infeção e suspeita de gravidez. <strong>Cuidados:</strong> não se destina à aspiração de ovócitos, à fertilização in vitro, à transferência intratubária de gâmetas ou zigotos, nem a qualquer outro procedimento intratubário. Fornecido estéril: não usar se a barreira estéril estiver danificada. Uso único: não reutilizar, reprocessar nem reesterilizar.</p>
+          <div class="tc-uso3 r20-reveal">
+            <article class="tc-uso-col">
+              <span class="tc-alt-ref">Ref. CP0612005</span>
+              <h3>Tampa</h3>
+              <ol>
+                <li><strong>Encher com soro</strong>Expulse o ar e deixe a ponta 0,5 a 1 cm à frente da bainha.</li>
+                <li><strong>Encostar a bainha</strong>Com um espéculo, toque suavemente com a ponta da bainha no orifício externo do colo.</li>
+                <li><strong>Avançar o cateter</strong>Com a bainha imóvel, avance até a banda ficar no orifício externo ou perto dele.</li>
+                <li><strong>Colocar a sonda</strong>Retire o espéculo e introduza a sonda transvaginal ao lado do cateter.</li>
+                <li><strong>Injetar o soro</strong>São normalmente suficientes 3 a 20 ml.</li>
+              </ol>
+              <p><strong>Contraindicações:</strong> suspeita de infeção e suspeita de gravidez. Não se destina à aspiração de ovócitos, à fertilização in vitro nem a procedimentos intratubários.</p>
+            </article>
+            <article class="tc-uso-col">
+              <span class="tc-alt-ref">Ref. PM2010733</span>
+              <h3>Cateter CH 7,5</h3>
+              <ol>
+                <li><strong>Ver o colo</strong>Introduza um espéculo vaginal. Em alguns casos pode ser precisa uma pinça de Pozzi.</li>
+                <li><strong>Encostar o cone</strong>Posicione o cone de espuma contra o colo do útero, para o vedar.</li>
+                <li><strong>Injetar</strong>Injete pela torneira de uma via, com o cone sempre encostado ao colo.</li>
+              </ol>
+              <p><strong>Antes de usar:</strong> consulte as instruções fornecidas com o produto, incluindo as contraindicações.</p>
+            </article>
+            <article class="tc-uso-col">
+              <span class="tc-alt-ref">Ref. PM2020733</span>
+              <h3>Cateter CH 4,5 deslizante</h3>
+              <ol>
+                <li><strong>Ver o colo</strong>Introduza um espéculo vaginal. Em alguns casos pode ser precisa uma pinça de Pozzi.</li>
+                <li><strong>Encostar o cone</strong>Posicione o cone de espuma contra o colo do útero, para o vedar.</li>
+                <li><strong>Avançar o cateter</strong>Faça deslizar o cateter dentro do cabo, para subir na cavidade uterina.</li>
+                <li><strong>Injetar</strong>Injete pela torneira de uma via, com o cone sempre encostado ao colo.</li>
+              </ol>
+              <p><strong>Antes de usar:</strong> consulte as instruções fornecidas com o produto, incluindo as contraindicações.</p>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -2260,126 +2386,76 @@
         <div class="r20-container">
           <div class="r20-reveal">
             <span class="r20-kicker">Especificações</span>
-            <h2 class="r20-title">Ficha técnica.</h2>
-          </div>
-
-          <div class="es-spec-wrap r20-reveal">
-            <div class="es-spec">
-              <h3>Características técnicas</h3>
-              <table>
-                <tbody>
-                  <tr><th scope="row">Designação</th><td>Tampa Catheter, 5 French, 33 cm, para histerossonografia</td></tr>
-                  <tr><th scope="row">Fabricante</th><td>CooperSurgical, Inc., Trumbull (EUA) · fabricado nos EUA</td></tr>
-                  <tr><th scope="row">Referências</th><td>CP0612005 (Speculum) · 61-2005 (fabricante)</td></tr>
-                  <tr><th scope="row">Indicação</th><td>Histerossonografia: injeção de soro fisiológico na cavidade uterina para o exame ecográfico do útero</td></tr>
-                  <tr><th scope="row">Calibre</th><td>5 Fr (≈ 1,7 mm)</td></tr>
-                  <tr><th scope="row">Comprimento</th><td>33 cm</td></tr>
-                  <tr><th scope="row">Marcador</th><td>Banda a 7 cm da ponta distal</td></tr>
-                  <tr><th scope="row">Construção</th><td>Cateter transparente e flexível, com bainha introdutora de ponta arredondada</td></tr>
-                  <tr><th scope="row">Conector</th><td>Luer-lock</td></tr>
-                  <tr><th scope="row">Balão</th><td>Sem balão</td></tr>
-                  <tr><th scope="row">Látex</th><td>Não fabricado com látex de borracha natural</td></tr>
-                  <tr><th scope="row">Embalagem</th><td>20 conjuntos por caixa</td></tr>
-                </tbody>
-              </table>
-            </div>
-
-            <div class="ip-spec-col">
-              <div class="es-spec">
-                <h3>Documentos</h3>
-                <div class="tc-docs">
-                  <a class="tc-doc" href="https://www.speculum.pt/files/files/pdfs/CP0612005%20%20%20%20%20%20%20%20%20.pdf" target="_blank" rel="noopener">
-                    <svg aria-hidden="true"><use href="#tc-i-pdf"/></svg>
-                    <div><strong>Ficha técnica (PDF)</strong><span>Speculum · CP0612005 · português</span></div>
-                  </a>
-                  <a class="tc-doc" href="https://www.coopersurgical.com/wp-content/uploads/2023/11/Tampa-Catheter-Instructions-for-Use.pdf" target="_blank" rel="noopener">
-                    <svg aria-hidden="true"><use href="#tc-i-pdf"/></svg>
-                    <div><strong>Instruções de utilização (PDF)</strong><span>CooperSurgical · inglês, alemão, espanhol, francês e italiano</span></div>
-                  </a>
-                </div>
-              </div>
-
-              <div class="es-spec">
-                <h3>Utilização e segurança</h3>
-                <table>
-                  <tbody>
-                    <tr><th scope="row">Volume de soro</th><td>Normalmente 3 a 20 ml</td></tr>
-                    <tr><th scope="row">Contraindicações</th><td>Suspeita de infeção; suspeita de gravidez</td></tr>
-                    <tr><th scope="row">Esterilidade</th><td>Estéril; esterilizado por irradiação</td></tr>
-                    <tr><th scope="row">Reutilização</th><td>Uso único</td></tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="es-spec">
-                <h3>Também em histerossonografia</h3>
-                <div class="tc-docs">
-                  <a class="tc-doc" href="https://www.speculum.pt/pt/produtos/549-histerossonografia/45618-estilete-tampa-cateter">
-                    <img src="https://www.speculum.pt/files/images/products/CP0610020.jpg" alt="" width="56" height="56" loading="lazy">
-                    <div><strong>Estilete para cateter</strong><span>Ref. CP0610020 · 10 unidades por embalagem</span></div>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- OUTROS CATETERES -->
-      <section id="tcOutros" class="r20-section r20-soft">
-        <div class="r20-container">
-          <div class="r20-reveal">
-            <span class="r20-kicker">Outros cateteres</span>
-            <h2 class="r20-title">Com cone de espuma, para vedar o colo.</h2>
-            <p class="r20-lead">
-              Os cateteres rígidos da Prince Medical servem para histerossonografia e para
-              histerografia. O cone de espuma encosta ao colo do útero e garante a estanquidade
-              durante o exame.
-            </p>
-          </div>
-
-          <div class="tc-alt-grid">
-            <article class="tc-alt r20-reveal">
-              <div class="tc-alt-img"><img src="images/products/prince-pm-care-1v-ps2010733.jpg" alt="Cateter de histerossonografia PM2010733: cabo rígido verde, cone de espuma azul grande e torneira de uma via" width="871" height="420" loading="lazy"></div>
-              <div class="tc-alt-body">
-                <span class="tc-alt-ref">Ref. PM2010733</span>
-                <h3>Cateter CH 7,5 com cone de 25 mm</h3>
-                <p>Modelo grande, com o cone de espuma mais largo. Cateter transparente num cabo rígido.</p>
-                <a class="tc-alt-link" href="https://www.speculum.pt/pt/produtos/546-histerossonografia/52222-cateter-histerossonogch75-dia245mm33cm">Ver no speculum.pt →</a>
-              </div>
-            </article>
-
-            <article class="tc-alt r20-reveal">
-              <div class="tc-alt-img"><img src="images/products/prince-pm-care-1v-ps2020733.jpg" alt="Cateter de histerossonografia deslizante PM2020733: cabo rígido azul com porca estriada, cone de espuma e torneira de uma via" width="907" height="483" loading="lazy"></div>
-              <div class="tc-alt-body">
-                <span class="tc-alt-ref">Ref. PM2020733</span>
-                <h3>Cateter CH 4,5 deslizante</h3>
-                <p>O cateter desliza dentro do cabo rígido e permite avançar mais na cavidade uterina para a injeção.</p>
-                <a class="tc-alt-link" href="https://www.speculum.pt/pt/contactos">Pedir informação →</a>
-              </div>
-            </article>
+            <h2 class="r20-title">Ficha técnica dos três.</h2>
           </div>
 
           <div class="es-spec tc-comp r20-reveal">
-            <h3>Comparar os três cateteres</h3>
-            <div class="tc-comp-scroll" tabindex="0" role="region" aria-label="Tabela de comparação dos três cateteres">
+            <div class="tc-comp-scroll" tabindex="0" role="region" aria-label="Ficha técnica dos três cateteres">
               <table>
                 <thead>
-                  <tr><td></td><th scope="col">Tampa<span>CP0612005</span></th><th scope="col">CH 7,5<span>PM2010733</span></th><th scope="col">CH 4,5 deslizante<span>PM2020733</span></th></tr>
+                  <tr><td></td><th scope="col"><img src="images/products/coopersurgical-tampa-branco.jpg" alt="" width="440" height="402" loading="lazy">Tampa<span>Ref. CP0612005</span></th><th scope="col"><img src="images/products/prince-pm-care-1v-ps2010733.jpg" alt="" width="871" height="420" loading="lazy">Cateter CH 7,5<span>Ref. PM2010733</span></th><th scope="col"><img src="images/products/prince-pm-care-1v-ps2020733.jpg" alt="" width="907" height="483" loading="lazy">Cateter CH 4,5 deslizante<span>Ref. PM2020733</span></th></tr>
                 </thead>
                 <tbody>
-                  <tr><th scope="row">Diâmetro</th><td>5 Fr (≈ 1,7 mm)</td><td>CH 7,5 · 2,45 mm</td><td>CH 4,5 · 1,5 mm</td></tr>
-                  <tr><th scope="row">Comprimento</th><td>33 cm</td><td>33 cm</td><td>34 cm</td></tr>
-                  <tr><th scope="row">Vedação do colo</th><td>Sem balão nem cone</td><td>Cone de espuma de 25 mm</td><td>Cone de espuma de 15 mm</td></tr>
-                  <tr><th scope="row">Condução</th><td>Bainha introdutora</td><td>Cabo rígido</td><td>Cabo rígido, com cateter deslizante</td></tr>
-                  <tr><th scope="row">Exames</th><td>Histerossonografia</td><td>Histerossonografia e histerografia</td><td>Histerossonografia e histerografia</td></tr>
-                  <tr><th scope="row">Esterilização</th><td>Irradiação</td><td>Óxido de etileno</td><td>Óxido de etileno</td></tr>
-                  <tr><th scope="row">Embalagem</th><td>20 por caixa</td><td>5 por caixa</td><td>5 por caixa</td></tr>
                   <tr><th scope="row">Fabricante</th><td>CooperSurgical (EUA)</td><td>Prince Medical (França)</td><td>Prince Medical (França)</td></tr>
+                  <tr><th scope="row">Modelo do fabricante</th><td>Tampa Catheter · 61-2005</td><td>PM-CARE 1V-STD · PS2010733</td><td>PM-CARE 1V-STD · PS2020733</td></tr>
+                  <tr><th scope="row">Exames</th><td>Histerossonografia</td><td>Histerossonografia e histerografia</td><td>Histerossonografia e histerografia</td></tr>
+                  <tr><th scope="row">Diâmetro</th><td>5 Fr (≈ 1,7 mm)</td><td>CH 7,5 (2,45 mm)</td><td>CH 4,5 (1,5 mm)</td></tr>
+                  <tr><th scope="row">Comprimento</th><td>33 cm</td><td>33 cm</td><td>34 cm</td></tr>
+                  <tr><th scope="row">Vedação do colo</th><td>Não veda: sem balão nem cone</td><td>Cone de espuma de 25 mm</td><td>Cone de espuma de 15 mm</td></tr>
+                  <tr><th scope="row">Condução</th><td>Bainha introdutora de ponta arredondada</td><td>Cabo rígido</td><td>Cabo rígido, com cateter deslizante</td></tr>
+                  <tr><th scope="row">Referência de posição</th><td>Banda a 7 cm da ponta</td><td>—</td><td>—</td></tr>
+                  <tr><th scope="row">Ligação</th><td>Luer-lock</td><td>Torneira de uma via</td><td>Torneira de uma via</td></tr>
+                  <tr><th scope="row">Materiais</th><td>Cateter transparente e flexível</td><td>Cateter em PBA transparente, cabo em poliéster, cone em espuma de poliuretano</td><td>Cateter em polietileno transparente, cabo em poliéster, cone em espuma de poliuretano</td></tr>
+                  <tr><th scope="row">Esterilização</th><td>Irradiação</td><td>Óxido de etileno</td><td>Óxido de etileno</td></tr>
+                  <tr><th scope="row">Látex</th><td>Sem látex de borracha natural</td><td>Sem látex</td><td>Sem látex</td></tr>
+                  <tr><th scope="row">Reutilização</th><td>Uso único</td><td>Uso único</td><td>Uso único</td></tr>
+                  <tr><th scope="row">Embalagem</th><td>20 por caixa</td><td>5 por caixa, em embalagem individual</td><td>5 por caixa, em embalagem individual</td></tr>
                 </tbody>
               </table>
             </div>
-            <p class="tc-comp-nota">Os três são estéreis, de uso único e sem látex. CH e Fr são a mesma escala: 3 CH = 1 mm. <a href="https://www.speculum.pt/files/files/pdfs/PM2010733%20%20%20%20%20%20%20%20%20.pdf" target="_blank" rel="noopener">Ficha técnica dos cateteres PM (PDF)</a></p>
+            <p class="tc-comp-nota">CH e Fr são a mesma escala: 3 CH = 1 mm. Um traço indica que o fabricante não refere essa característica.</p>
+          </div>
+
+          <div class="tc-docs3 r20-reveal">
+            <div class="es-spec">
+              <h3>Tampa</h3>
+              <div class="tc-docs">
+                <a class="tc-doc" href="https://www.speculum.pt/files/files/pdfs/CP0612005%20%20%20%20%20%20%20%20%20.pdf" target="_blank" rel="noopener">
+                  <svg aria-hidden="true"><use href="#tc-i-pdf"/></svg>
+                  <div><strong>Ficha técnica (PDF)</strong><span>Speculum · português</span></div>
+                </a>
+                <a class="tc-doc" href="https://www.coopersurgical.com/wp-content/uploads/2023/11/Tampa-Catheter-Instructions-for-Use.pdf" target="_blank" rel="noopener">
+                  <svg aria-hidden="true"><use href="#tc-i-pdf"/></svg>
+                  <div><strong>Instruções de utilização (PDF)</strong><span>CooperSurgical · em inglês e mais 4 línguas</span></div>
+                </a>
+              </div>
+            </div>
+            <div class="es-spec">
+              <h3>CH 7,5 e CH 4,5 deslizante</h3>
+              <div class="tc-docs">
+                <a class="tc-doc" href="https://www.speculum.pt/files/files/pdfs/PM2010733%20%20%20%20%20%20%20%20%20.pdf" target="_blank" rel="noopener">
+                  <svg aria-hidden="true"><use href="#tc-i-pdf"/></svg>
+                  <div><strong>Ficha técnica (PDF)</strong><span>Speculum · cobre os dois modelos</span></div>
+                </a>
+                <a class="tc-doc" href="https://www.prince-medical.com/en/gynaecology/hysterography-and-hysterosonography/pm-care-1v-std" target="_blank" rel="noopener">
+                  <svg aria-hidden="true"><use href="#tc-i-pdf"/></svg>
+                  <div><strong>Página do fabricante</strong><span>Prince Medical · em inglês</span></div>
+                </a>
+              </div>
+            </div>
+            <div class="es-spec">
+              <h3>Também disponível</h3>
+              <div class="tc-docs">
+                <a class="tc-doc" href="https://www.speculum.pt/pt/produtos/549-histerossonografia/45618-estilete-tampa-cateter">
+                  <img src="https://www.speculum.pt/files/images/products/CP0610020.jpg" alt="" width="56" height="56" loading="lazy">
+                  <div><strong>Estilete para cateter</strong><span>Ref. CP0610020 · 10 por embalagem</span></div>
+                </a>
+                <a class="tc-doc" href="https://www.speculum.pt/pt/contactos">
+                  <svg aria-hidden="true"><use href="#kc-i-box"/></svg>
+                  <div><strong>Preços e prazos</strong><span>Fale com a Speculum</span></div>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -2390,8 +2466,8 @@
           <div>
             <h2>Faz histerossonografias na sua clínica?</h2>
             <p>
-              Fale com a Speculum para saber preços, prazos de entrega e quantidades do cateter
-              Tampa para o seu serviço.
+              Fale com a Speculum para saber preços, prazos de entrega e quantidades dos três
+              cateteres para o seu serviço.
             </p>
           </div>
 
@@ -2936,10 +3012,19 @@
        que é o que corresponde a 1,5 mm (3 CH = 1 mm). Usado 4,5.
      - speculum.pt: PM2010733 tem ficha (52222), mas a descrição diz "dia1,5mm", quando são 2,45 mm; PM2020733 não apareceu na pesquisa do site.
      - Fotos: imagens embutidas na p. 19 do catálogo de 2025 (871×420 e 907×483, esta composta sobre branco com a máscara do PDF). -->
+<!-- Atualização de 2026-12-22, os três cateteres ao mesmo nível:
+     - Instruções da Prince Medical: o PDF "Notice PM-CARE-1V-STD-multi" no site do fabricante diz só "Document à venir / coming soon".
+       Os passos dos PM vêm da página do fabricante (espuma contra o colo; o deslizante avança mais na cavidade) e da ficha do
+       distribuidor Farla Medical (espéculo, ver o colo, pinça de Pozzi em alguns casos). Contraindicações não publicadas: a página remete
+       para as instruções fornecidas com o produto.
+     - Materiais dos PM: ficha técnica PM HYSTERO Rev.003 (2018).
+     - Pormenores: recortes ampliados 2x das fotos oficiais (folheto Tampa; catálogo Prince Medical 2025, p. 19).
+       coopersurgical-tampa-branco.jpg (440×402) é a foto da página do produto na CooperSurgical, usada no topo e na ficha técnica.
+     - As posições do cabo e da porca no esquema são ilustrativas; os cones estão desenhados na proporção 25/15 mm. -->
 <!-- Imagens: coopersurgical-tampa-folheto.jpg é a foto do folheto oficial "Tampa Catheter" (CooperSurgical, Form 81104 09/06), imagem embutida no PDF (971×726); o PDF já não está no site da CooperSurgical, obtido no Internet Archive (web.archive.org/web/20240711221350/https://www.coopersurgical.com/product-resources/bdefa8ab-fb2b-4628-9119-95f3ab9588ae_Tampa-Catheter-Brochure.pdf). O folheto confirma: "Sterile, 20 sets per box · 4 boxes (80 sets) per case".
-     coopersurgical-tampa-catalogo.jpg é a foto do Tampa no catálogo CooperSurgical 2026 (imagem embutida no PDF,
+     (Desde 2026-12-22 as duas seguintes já não são usadas na página.) coopersurgical-tampa-catalogo.jpg é a foto do Tampa no catálogo CooperSurgical 2026 (imagem embutida no PDF,
      655×999, CMYK passada a RGB). coopersurgical-tampa-ponta.jpg é um recorte dela (ponta, banda do marcador e rebordo
-     da bainha). A foto de 440×402 da página da CooperSurgical e do speculum.pt é mais pequena e não foi usada. O esquema
+     da bainha). A foto de 440×402 da página da CooperSurgical e do speculum.pt é mais pequena; serve só nas miniaturas. O esquema
      do cateter é um SVG desenhado nesta página. -->
 
 </body>
