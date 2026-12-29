@@ -6,13 +6,13 @@
 
   <title>Speculum | Ecógrafo portátil Kosmos (EchoNous)</title>
 
-  <meta name="description" content="Ecógrafo portátil Kosmos, da EchoNous: sondas Torso-One e Lexsa para iPad, com Doppler a cores, AI FAST, Auto EF, volume da bexiga e ligação DICOM. Peça uma demonstração à Speculum.">
+  <meta name="description" content="Ecógrafo portátil Kosmos, da EchoNous: sondas Torso-One e Lexsa para iPad, com Doppler a cores, AI FAST, Auto EF, AutoBladder (volume da bexiga) e ligação DICOM. Peça uma demonstração à Speculum.">
   <link rel="canonical" href="https://www.speculum.pt/ultrassonografia-ecografo-portatil.html">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_PT">
   <meta property="og:site_name" content="Speculum">
   <meta property="og:title" content="Ecógrafo portátil Kosmos (EchoNous)">
-  <meta property="og:description" content="Ecógrafo portátil Kosmos, da EchoNous: sondas Torso-One e Lexsa para iPad, com Doppler a cores, AI FAST, Auto EF, volume da bexiga e ligação DICOM. Peça uma demonstração à Speculum.">
+  <meta property="og:description" content="Ecógrafo portátil Kosmos, da EchoNous: sondas Torso-One e Lexsa para iPad, com Doppler a cores, AI FAST, Auto EF, AutoBladder (volume da bexiga) e ligação DICOM. Peça uma demonstração à Speculum.">
   <meta property="og:url" content="https://www.speculum.pt/ultrassonografia-ecografo-portatil.html">
   <meta property="og:image" content="https://www.speculum.pt/files/images/products/kosmos-exame-cardiaco.jpg">
 
@@ -1727,12 +1727,11 @@
     #root .ks-hero .es-hero-visual a[href="#ksConfiguracoes"] img { object-fit: contain; object-position: center; padding: 0 12px; box-sizing: border-box; }
     #root .ks-hero .es-hero-visual a:not(.es-hero-main) figcaption { margin: 0; padding: 12px; }
     /* o core.css do site força margin-top em tudo o que vem a seguir a uma imagem */
-    #root .ks-hero figure img + *, #root .ks-probe-foto + *, #root .ks-scan-grid img + *, #root .ks-trio > img + *, #root .ks-link-top > img + * { margin-top: 0 !important; }
+    #root .ks-hero figure img + *, #root .ks-probe-foto + *, #root .ks-trio > img + *, #root .ks-link-top > img + * { margin-top: 0 !important; }
     #root .ks-video button img + .ks-play { margin: auto !important; }
     #root .ks-link-grid img + *, #root .ks-doppler-grid img + * { margin-top: 12px !important; }
     .ks-photo { margin: 0; overflow: hidden; border-radius: 23px; box-shadow: var(--shadow); }
     #root .ks-photo img { display: block; width: 100%; height: auto; padding: 0; border-radius: 0; box-shadow: none; }
-    #root .ks-photo-tall img { height: 100%; min-height: 420px; object-fit: cover; object-position: 62% center; }
     #root .ks-sticky { align-self: start; align-content: start; position: sticky; top: calc(var(--header-now, 90px) + var(--search-h, 0px) + var(--subnav-h, 45px) + 24px); margin-top: 38px; }
     #root a.ks-link { color: #005a85; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
     .ks-probe-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 19px; margin-top: 40px; }
@@ -1776,10 +1775,13 @@
     #root .ks-ai-grid .r20-software-image img { padding: 0; border-radius: 0; box-shadow: none; object-position: center top; }
     .ks-ai-grid .r20-software-summary { font-size: 14px; }
     .ks-tag { margin-top: auto; padding-top: 14px; color: #12dcff; font-size: 12px; font-weight: 700; }
-    .ks-scan-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 40px; }
-    .ks-scan-grid figure { margin: 0; overflow: hidden; border-radius: 14px; background: #000; }
-    #root .ks-scan-grid img { display: block; width: 100%; height: auto; aspect-ratio: 1100 / 824; object-fit: cover; padding: 0; border-radius: 0; box-shadow: none; }
-    .ks-scan-grid figcaption { padding: 10px 14px 12px; background: #0b1a2c; color: #d6e5ee; font-size: 13px; font-weight: 700; }
+    .ks-dados { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px; margin: 40px 0 0; padding: 0; }
+    .ks-dados div { padding: 22px 0 0; border-top: 2px solid #087fa8; }
+    .ks-dados dt { margin: 0; color: #00527f; font-family: "Montserrat", sans-serif; font-size: 32px; font-weight: 800; line-height: 1.2; }
+    .ks-dados dd { margin: 8px 0 0; color: #617581; font-size: 14px; line-height: 1.6; }
+    .ks-photo-centro { align-self: center; }
+    .ks-bex-video { margin: 14px 0 0; font-size: 15px; }
+    #root .ks-ai-grid .r20-software-summary a { color: #12dcff; text-decoration: underline; text-underline-offset: 3px; }
     #root .ks-config-grid .es-model-img { min-height: 260px; }
     #root .ks-config-grid .es-model { grid-template-rows: auto 1fr; }
     #root .ks-config-grid .es-model-body { align-self: start; }
@@ -1811,14 +1813,12 @@
     #root a.ks-wa { padding: 13px 21px; border: 1px solid rgba(255, 255, 255, .6); border-radius: 11px; color: #ffffff; font-size: 13px; font-weight: 800; }
     #root a.ks-wa:hover { background: rgba(255, 255, 255, .12); }
     @media (prefers-reduced-motion: reduce) { .ks-play { transition: none; } }
-    @media (max-width: 1100px) { .ks-scan-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 991px) { .ks-table-row, .ks-trio { grid-template-columns: 1fr; } #root .ks-trio > img { height: auto; min-height: 0; } }
     @media (max-width: 820px) {
       #root .ks-sticky { position: static; margin-top: 0; }
-      #root .ks-photo-tall img { min-height: 0; }
       .ks-hero .es-hero-main { display: block; }
       #root .ks-hero .es-hero-main img { height: 240px; }
-      .ks-video-grid, .ks-link-grid, .ks-probe-grid, .ks-doppler-grid, .ks-link-top { grid-template-columns: 1fr; }
+      .ks-video-grid, .ks-link-grid, .ks-probe-grid, .ks-doppler-grid, .ks-dados, .ks-link-top { grid-template-columns: 1fr; }
       .ks-link-top { gap: 24px; }
       #root .ks-link-top > img { max-width: 300px; margin: 0 auto; }
       .ks-cta-btns { align-items: flex-start; margin-top: 24px; }
@@ -2261,8 +2261,8 @@
         <a href="#ksHero">Visão Geral</a>
         <a href="#ksCaracteristicas">Características</a>
         <a href="#ksSondas">Sondas</a>
+        <a href="#ksBexiga">AutoBladder</a>
         <a href="#ksIA">Inteligência artificial</a>
-        <a href="#ksMulher">Ginecologia e obstetrícia</a>
         <a href="#ksConfiguracoes">Configurações</a>
         <a href="#ksVideos">Vídeos</a>
         <a href="#ksEspecificacoes">Especificações</a>
@@ -2286,8 +2286,8 @@
             <p>
               O Kosmos, da EchoNous, liga-se por cabo a um iPad compatível e faz ecografia cardíaca,
               pulmonar, abdominal, vascular e musculoesquelética. Tem Doppler a cores e, em opção, Doppler pulsado,
-              contínuo e tecidular e ferramentas de inteligência artificial que ajudam a adquirir
-              e a medir.
+              contínuo e tecidular e ferramentas de inteligência artificial, como o AutoBladder,
+              que mede o volume da bexiga.
             </p>
 
             <div class="r20-actions">
@@ -2442,13 +2442,12 @@
                 <thead><tr><td></td><th scope="col">Torso-One</th><th scope="col">Lexsa</th></tr></thead>
                 <tbody>
                   <tr><th scope="row">Coração</th><td>Sim</td><td class="ks-no">Não</td></tr>
-                  <tr><th scope="row">Abdómen e bexiga</th><td>Sim</td><td class="ks-no">Não</td></tr>
+                  <tr><th scope="row">Abdómen</th><td>Sim</td><td class="ks-no">Não</td></tr>
+                  <tr><th scope="row">Volume da bexiga (AutoBladder)</th><td>Opção</td><td class="ks-no">Não</td></tr>
                   <tr><th scope="row">Pulmão</th><td>Sim</td><td>Sim</td></tr>
                   <tr><th scope="row">Vascular</th><td class="ks-no">Não</td><td>Sim</td></tr>
                   <tr><th scope="row">Nervo</th><td class="ks-no">Não</td><td>Sim</td></tr>
                   <tr><th scope="row">Musculoesquelético</th><td class="ks-no">Não</td><td>Sim</td></tr>
-                  <tr><th scope="row">Obstetrícia</th><td>Opção</td><td class="ks-no">Não</td></tr>
-                  <tr><th scope="row">Ginecologia</th><td>Opção</td><td class="ks-no">Não</td></tr>
                   <tr><th scope="row">Doppler transcraniano (adulto)</th><td>Opção</td><td class="ks-no">Não</td></tr>
                 </tbody>
               </table>
@@ -2480,6 +2479,65 @@
               <figure><img src="images/products/kosmos-doppler-tdi.jpg" alt="Traçado de Doppler tecidular no ecrã do Kosmos" width="1200" height="838" loading="lazy"><figcaption><strong>Tecidular (TDI)</strong>Mede a velocidade do músculo cardíaco.</figcaption></figure>
             </div>
           </div>
+        </div>
+      </section>
+
+      <!-- AUTOBLADDER -->
+      <section id="ksBexiga" class="r20-section">
+        <div class="r20-container">
+          <div class="r20-grid-2 ks-bexiga">
+            <div class="r20-reveal">
+              <span class="r20-kicker">AutoBladder</span>
+              <h2 class="r20-title">O volume da bexiga, medido automaticamente.</h2>
+              <p class="r20-lead">
+                O AutoBladder, a que a EchoNous chama Kosmos Bladder AI, reconhece a bexiga, orienta
+                a posição da sonda e calcula o volume. É uma opção para a sonda Torso-One.
+              </p>
+              <div class="r20-feature-list">
+                <div class="r20-feature">
+                  <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#sd-i-drop"/></svg></div>
+                  <div>
+                    <h3>Antes e depois da micção</h3>
+                    <p>Há um percurso para cada caso. Se o volume detetado não corresponder ao que escolheu, o sistema propõe mudar para o outro.</p>
+                  </div>
+                </div>
+                <div class="r20-feature">
+                  <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#nt-i-target"/></svg></div>
+                  <div>
+                    <h3>Guia a mão em tempo real</h3>
+                    <p>Um vídeo mostra onde pousar a sonda e como a mover. No ecrã, a bexiga passa de amarelo a verde quando está centrada.</p>
+                  </div>
+                </div>
+                <div class="r20-feature">
+                  <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#sd-i-probe"/></svg></div>
+                  <div>
+                    <h3>Mais do que um medidor de bexiga</h3>
+                    <p>O mesmo equipamento faz ecografia do coração, do pulmão e do abdómen. Com a sonda Lexsa, ajuda também nos acessos vasculares.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figure class="ks-photo ks-photo-centro r20-reveal">
+              <img src="images/products/kosmos-autobladder.jpg" alt="Enfermeira a olhar para o ecrã do Kosmos, com a bexiga assinalada a verde pelo AutoBladder" width="890" height="720" loading="lazy">
+            </figure>
+          </div>
+
+          <div class="ks-doppler r20-reveal">
+            <h3>Como se mede</h3>
+            <div class="ks-doppler-grid">
+              <figure><img src="images/products/kosmos-autobladder-escolha.jpg" alt="Ecrã do Kosmos com a escolha entre volume antes da micção e volume depois da micção" width="1200" height="900" loading="lazy"><figcaption><strong>1. Escolher</strong>Volume antes ou depois da micção.</figcaption></figure>
+              <figure><img src="images/products/kosmos-bexiga.jpg" alt="Bexiga preenchida a verde no plano transversal, com o vídeo de orientação da sonda ao canto" width="1200" height="900" loading="lazy"><figcaption><strong>2. Captar</strong>Primeiro o plano transversal. Depois roda-se a sonda 90° para o sagital.</figcaption></figure>
+              <figure><img src="images/products/kosmos-autobladder-resultado.jpg" alt="Resultado do AutoBladder: volume de 445 ml, com a profundidade, a largura e o comprimento medidos nos dois planos" width="1200" height="900" loading="lazy"><figcaption><strong>3. Ler o resultado</strong>O volume aparece com as medidas dos dois planos. Pode guardar ou repetir.</figcaption></figure>
+            </div>
+          </div>
+
+          <dl class="ks-dados r20-reveal">
+            <div><dt>0,988</dt><dd>Correlação com a medição manual de três ecografistas, no estudo clínico do fabricante, com 146 participantes</dd></div>
+            <div><dt>±3 ml</dt><dd>Exatidão abaixo de 100 ml, em simulador. Entre 100 e 600 ml, é de ±3%</dd></div>
+            <div><dt>4 a 1400 ml</dt><dd>Volumes que o sistema deteta, segundo o fabricante</dd></div>
+          </dl>
+          <p class="nt-caption ks-note">Reveja sempre a imagem antes de aceitar o valor. Na mulher, confirme que a medição não inclui o útero. O AutoBladder não deve ser a única base de um diagnóstico. Imagens EchoNous.</p>
+          <p class="ks-bex-video"><a class="ks-link" href="#ksVideos">Ver o vídeo da medição</a></p>
         </div>
       </section>
 
@@ -2536,9 +2594,9 @@
               <span class="ks-tag">Torso-One · coração, pulmão, abdómen</span>
             </article>
             <article class="r20-software-card r20-reveal">
-              <div class="r20-software-image"><img src="images/products/kosmos-bexiga.jpg" alt="Kosmos Bladder AI com a bexiga preenchida a verde no plano transversal" width="1200" height="900" loading="lazy"></div>
-              <h3>Kosmos Bladder AI</h3>
-              <p class="r20-software-summary">Mede o volume da bexiga em dois planos, antes e depois da micção. Em simulador, a exatidão é de ±3 ml abaixo de 100 ml e de ±3% entre 100 e 600 ml.</p>
+              <div class="r20-software-image"><img src="images/products/kosmos-autobladder-uso.jpg" alt="Profissional de saúde a ver no ecrã do Kosmos a bexiga assinalada a verde" width="1080" height="684" loading="lazy"></div>
+              <h3>AutoBladder</h3>
+              <p class="r20-software-summary">Mede o volume da bexiga em dois planos, antes e depois da micção. <a href="#ksBexiga">Ver como funciona</a>.</p>
               <span class="ks-tag">Torso-One · bexiga</span>
             </article>
             <article class="r20-software-card r20-reveal">
@@ -2554,56 +2612,6 @@
             <p>A interpretação das imagens cabe sempre a um profissional de saúde com formação em ecografia. Segundo o fabricante, os resultados da análise de imagem não devem ser usados para rastreio, diagnóstico ou decisões de tratamento.</p>
             <p>Estas ferramentas têm licença própria e nem todas estão disponíveis em todos os mercados ou versões. Confirme connosco as que pode ter na sua configuração.</p>
           </div>
-        </div>
-      </section>
-
-      <!-- GINECOLOGIA E OBSTETRÍCIA -->
-      <section id="ksMulher" class="r20-section">
-        <div class="r20-container">
-          <div class="r20-grid-2 ks-mulher">
-            <div class="r20-reveal">
-              <span class="r20-kicker">Ginecologia e obstetrícia</span>
-              <h2 class="r20-title">Também na consulta da mulher.</h2>
-              <p class="r20-lead">
-                Desde a versão 5.0 da aplicação para iPad, a Torso-One pode ter predefinições de
-                obstetrícia e de ginecologia, com as medições e o relatório próprios. São opcionais.
-              </p>
-              <div class="r20-feature-list">
-                <div class="r20-feature">
-                  <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#sd-i-probe"/></svg></div>
-                  <div>
-                    <h3>Obstetrícia</h3>
-                    <p>Idade gestacional e peso fetal estimado, a partir da biometria. Mede também o líquido amniótico, o colo do útero, a frequência cardíaca fetal e a artéria umbilical, esta com Doppler pulsado.</p>
-                  </div>
-                </div>
-                <div class="r20-feature">
-                  <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#es-i-gyn"/></svg></div>
-                  <div>
-                    <h3>Ginecologia</h3>
-                    <p>Dimensões e volume do útero e dos ovários, endométrio, colo do útero e artérias ováricas. Calcula também o volume da bexiga.</p>
-                  </div>
-                </div>
-                <div class="r20-feature">
-                  <div class="r20-feature-icon"><svg aria-hidden="true"><use href="#nt-i-target"/></svg></div>
-                  <div>
-                    <h3>Só por via abdominal</h3>
-                    <p>O Kosmos não tem sonda endocavitária e não pode ser usado em exames intracavitários, nem em fertilização in vitro. Para ecografia transvaginal, veja os <a class="ks-link" href="ecografos.html">ecógrafos Samsung</a>.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <figure class="ks-photo ks-photo-tall r20-reveal">
-              <img src="images/products/kosmos-ginecologia.jpg" alt="Médica a fazer uma ecografia abdominal a uma mulher deitada, com o Kosmos num suporte ao lado da marquesa" width="1069" height="712" loading="lazy">
-            </figure>
-          </div>
-
-          <div class="ks-scan-grid r20-reveal">
-            <figure><img src="images/products/kosmos-utero.jpg" alt="Ecografia do útero em corte sagital, feita com o Kosmos" width="1100" height="824" loading="lazy"><figcaption>Útero, corte sagital</figcaption></figure>
-            <figure><img src="images/products/kosmos-ovario.jpg" alt="Ecografia do ovário esquerdo, feita com o Kosmos" width="1100" height="824" loading="lazy"><figcaption>Ovário esquerdo</figcaption></figure>
-            <figure><img src="images/products/kosmos-perfil-fetal.jpg" alt="Ecografia do perfil fetal, feita com o Kosmos" width="1100" height="824" loading="lazy"><figcaption>Perfil fetal</figcaption></figure>
-            <figure><img src="images/products/kosmos-femur.jpg" alt="Ecografia do fémur fetal, feita com o Kosmos" width="1100" height="824" loading="lazy"><figcaption>Fémur fetal</figcaption></figure>
-          </div>
-          <p class="nt-caption ks-note">Imagens EchoNous.</p>
         </div>
       </section>
 
@@ -2677,6 +2685,11 @@
             <p class="r20-lead">Três demonstrações da EchoNous, em inglês. O vídeo só é carregado do YouTube quando carregar em reproduzir.</p>
           </div>
           <div class="ks-video-grid r20-reveal">
+            <article class="ks-video" data-yt="q3NtLZIwAD0">
+              <button type="button" aria-label="Reproduzir o vídeo AutoBladder"><img src="images/products/kosmos-video-bexiga.jpg" alt="" width="960" height="540" loading="lazy"><span class="ks-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg></span></button>
+              <h3>AutoBladder</h3>
+              <p>A medição do volume da bexiga, passo a passo.</p>
+            </article>
             <article class="ks-video" data-yt="dDgcqRdyXfs">
               <button type="button" aria-label="Reproduzir o vídeo AI FAST"><img src="images/products/kosmos-video-ai-fast.jpg" alt="" width="960" height="540" loading="lazy"><span class="ks-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg></span></button>
               <h3>AI FAST</h3>
@@ -2686,11 +2699,6 @@
               <button type="button" aria-label="Reproduzir o vídeo Modo M"><img src="images/products/kosmos-video-modo-m.jpg" alt="" width="960" height="540" loading="lazy"><span class="ks-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg></span></button>
               <h3>Modo M</h3>
               <p>O movimento das estruturas ao longo do tempo.</p>
-            </article>
-            <article class="ks-video" data-yt="q3NtLZIwAD0">
-              <button type="button" aria-label="Reproduzir o vídeo Kosmos Bladder"><img src="images/products/kosmos-video-bexiga.jpg" alt="" width="960" height="540" loading="lazy"><span class="ks-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg></span></button>
-              <h3>Volume da bexiga</h3>
-              <p>A medição automática, passo a passo.</p>
             </article>
           </div>
         </div>
@@ -2776,7 +2784,7 @@
                     <tbody>
                       <tr><th scope="row">DICOM</th><td>PACS, lista de trabalho (MWL) e relatório estruturado<small>DICOMweb desde a versão 5.1. Encriptação TLS configurável</small></td></tr>
                       <tr><th scope="row">Exportação</th><td>DICOM ou unidade USB</td></tr>
-                      <tr><th scope="row">Relatórios</th><td>Cardíaco, abdominal, obstétrico e ginecológico</td></tr>
+                      <tr><th scope="row">Relatórios</th><td>Cardíaco e abdominal</td></tr>
                       <tr><th scope="row">Protocolo vascular</th><td>Carótida, artérias e veias dos membros inferiores</td></tr>
                       <tr><th scope="row">Internet</th><td>Só para registar a sonda, enviar exames e atualizar</td></tr>
                     </tbody>
@@ -3416,7 +3424,10 @@
      - Manual do utilizador Kosmos para iOS 5.1, português, P008470-005 Rev B (echonous.com, 2026-12): indicações e
        contraindicações, tabelas de modos e predefinições (o que é "recurso disponível para compra"), Auto Preset e Auto
        Doppler, exatidão do Bladder AI, dimensões, pesos, IPX7/IP32, autonomia do Link (3-8 h), DICOM/TLS, organismo 2797.
-     - Boletim técnico EchoNous para a UE, D012539 (2026-04), iOS 5.0: predefinições e medições de OB e GYN (opcionais).
+     - AutoBladder (nome comercial usado pela Speculum; a EchoNous chama-lhe Kosmos Bladder AI): percurso, exatidão e estudo
+       clínico (146 participantes, correlação 0,988, IC 95% 0,986-0,99) do mesmo manual; 4 a 1400 ml do comunicado de
+       lançamento (PR Newswire, 2025-01-28).
+     - Ginecologia e obstetrícia: retiradas da página em 2026-12-29.
      - Brochuras EchoNous de 2026: Torso-One (D009346 Rev M), Lexsa (D009673 Rev U), Kosmos Plus (D011210 Rev M),
        Kosmos Link (D012184 Rev C).
      - echonous.com: device-compatibility (iPads; Kosmos Link aprovado em Portugal), FAQ (sem internet, telemóveis,
