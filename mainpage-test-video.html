@@ -1014,20 +1014,34 @@ body { padding-top: var(--header-height); }
 
 
 
-/* Símbolo Speculum animado numa área estável, sem fotografia nem círculo. */
+/* Uma área estável: a equipa e a marca alternam sem alterar a altura da página. */
 .contact-cta-media--team { display: block; }
 .contact-cta-visual-stage { position: relative; width: 100%; max-width: 520px; margin-inline: auto; aspect-ratio: 4 / 3; isolation: isolate; }
-.contact-cta-brand-phase { position: absolute; inset: 0; display: grid; place-items: center; opacity: 1; pointer-events: none; }
-.contact-cta-brand-icon { position: relative; z-index: 1; display: block; width: 49%; height: auto; overflow: hidden; filter: drop-shadow(0 0 20px #7bd1f82e); transform-origin: center; animation: speculumHeartbeat 2.4s ease-in-out infinite; }
+.contact-cta-media--team .contact-cta-team-phase { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; object-fit: contain; opacity: 1; transform: none; animation: speculumTeamCycle 12s ease-in-out infinite; }
+.contact-cta-brand-phase { position: absolute; inset: 0; display: grid; place-items: center; opacity: 0; pointer-events: none; animation: speculumBrandCycle 12s ease-in-out infinite; }
+.contact-cta-brand-icon { position: relative; z-index: 1; display: block; width: 49%; height: auto; overflow: hidden; filter: drop-shadow(0 0 20px #7bd1f82e); transform-origin: center; animation: speculumHeartbeat 2.8s ease-in-out infinite; }
+.contact-cta-brand-halo { position: absolute; width: 72%; aspect-ratio: 1; border: 1px solid #7bd1f833; border-radius: 50%; box-shadow: 0 0 50px #7bd1f815, inset 0 0 35px #7bd1f80a; animation: speculumHalo 5.6s ease-in-out infinite; }
+@keyframes speculumTeamCycle {
+  0%, 34%, 100% { opacity: 1; transform: translateY(0) scale(1); }
+  46%, 94% { opacity: 0; transform: translateY(-12px) scale(.985); }
+}
+@keyframes speculumBrandCycle {
+  0%, 37%, 94%, 100% { opacity: 0; transform: translateY(10px) scale(.96); }
+  49%, 82% { opacity: 1; transform: translateY(0) scale(1); }
+}
 @keyframes speculumHeartbeat {
-  0%, 45%, 100% { transform:scale(1); filter:none; }
-  12% { transform:scale(1.18); filter:drop-shadow(0 0 4px #ffffff80) drop-shadow(0 0 10px #ffffff33); }
-  24% { transform:scale(1); filter:none; }
-  33% { transform:scale(1.11); filter:drop-shadow(0 0 3px #ffffff66) drop-shadow(0 0 8px #ffffff26); }
+  0%, 36%, 100% { transform: scale(1); }
+  12% { transform: scale(1.055); }
+  23% { transform: scale(1); }
+  29% { transform: scale(1.025); }
+}
+@keyframes speculumHalo {
+  0%, 100% { transform: scale(.96); opacity: .5; }
+  50% { transform: scale(1.045); opacity: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .contact-cta-brand-icon { animation: none; }
-  .contact-cta-brand-phase { animation: none; opacity: 1; }
+  .contact-cta-team-phase { animation: none !important; opacity: 1 !important; transform: none !important; }
+  .contact-cta-brand-phase { display: none; }
 }
 
 
@@ -1204,37 +1218,6 @@ body { padding-top: var(--header-height); }
 .hero-slider .swiper-slide:not(.slide-campaign) { --slide-position-y: 12%; }
 
 
-/* Duas partes naturais do símbolo: interior primeiro na saída, coração depois. */
-.contact-cta-brand-phase { opacity:1; animation:none; transform:none; }
-.speculum-heart-outline,.speculum-heart-interior { transform-box:view-box; transform-origin:50% 46%; }
-.speculum-heart-outline { animation:speculumHeartOutlineCycle 14s cubic-bezier(.4,0,.2,1) infinite; }
-.speculum-heart-interior { animation:speculumHeartInteriorCycle 14s cubic-bezier(.4,0,.2,1) infinite; }
-@keyframes speculumHeartOutlineCycle {
-  0% { opacity:0; transform:scale(.05) rotate(45deg); }
-  .4% { opacity:1; transform:scale(.1) rotate(40deg); }
-  3.5% { opacity:1; transform:scale(1.22) rotate(0deg); }
-  5.5%, 85.3% { opacity:1; transform:scale(1) rotate(0deg); }
-  87.3% { opacity:1; transform:scale(1.22) rotate(0deg); }
-  99.6% { opacity:1; transform:scale(.05) rotate(-45deg); }
-  100% { opacity:0; transform:scale(.05) rotate(-45deg); }
-}
-@keyframes speculumHeartInteriorCycle {
-  0%, .3% { opacity:0; transform:scale(.05) rotate(45deg); }
-  .7% { opacity:1; transform:scale(.1) rotate(40deg); }
-  3.8% { opacity:1; transform:scale(1.22) rotate(0deg); }
-  5.8%, 85% { opacity:1; transform:scale(1) rotate(0deg); }
-  87% { opacity:1; transform:scale(1.22) rotate(0deg); }
-  99.3% { opacity:1; transform:scale(.05) rotate(-45deg); }
-  99.7%, 100% { opacity:0; transform:scale(.05) rotate(-45deg); }
-}
-@media(prefers-reduced-motion:reduce) {
- .contact-cta-brand-phase { opacity:1; transform:none; animation:none; }
- .contact-cta-brand-icon,.speculum-heart-outline,.speculum-heart-interior { animation:none; opacity:1; transform:none; }
-}
-
-/* Néon subtil apenas durante o batimento, sem círculo. */
-.contact-cta-brand-icon { overflow:visible; filter:none; }
-@media(prefers-reduced-motion:reduce) { .contact-cta-brand-icon { filter:none; } }
 </style>
 <style>
 /* Especialidades: secção própria logo a seguir ao slider (substitui a barra lateral). */
@@ -2421,16 +2404,13 @@ body { padding-top: var(--header-height); }
       </div>
             <div class="contact-cta-media contact-cta-media--team">
         <div class="contact-cta-visual-stage">
+          <img class="contact-cta-team-phase" src="images/equipa-atendimento-speculum.webp" alt="Imagem ilustrativa de dois profissionais de atendimento com auscultadores e expressão acolhedora." loading="lazy" decoding="async" width="1040" height="780">
           <div class="contact-cta-brand-phase" aria-hidden="true">
+            <span class="contact-cta-brand-halo"></span>
             <!-- Recorte visual do símbolo original; o ficheiro do logótipo é preservado. -->
-            <svg class="contact-cta-brand-icon" viewBox="0 0 1004 1043" xmlns="http://www.w3.org/2000/svg" focusable="false" overflow="visible">
- <defs>
-  <clipPath id="speculum-interior-clip" clipPathUnits="userSpaceOnUse"><ellipse cx="503" cy="474" rx="345" ry="345"/></clipPath>
-  <mask id="speculum-heart-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1004" height="1043"><rect x="0" y="0" width="1004" height="1043" fill="white"/><ellipse cx="503" cy="474" rx="345" ry="345" fill="black"/></mask>
- </defs>
- <g class="speculum-heart-outline"><g mask="url(#speculum-heart-mask)"><image href="https://www.speculum.pt/page/Site-Speculum/images/logo_speculum_white.png" width="5279" height="1043"/></g></g>
- <g class="speculum-heart-interior"><g clip-path="url(#speculum-interior-clip)"><image href="https://www.speculum.pt/page/Site-Speculum/images/logo_speculum_white.png" width="5279" height="1043"/></g></g>
-</svg>
+            <svg class="contact-cta-brand-icon" viewBox="0 0 1004 1043" xmlns="http://www.w3.org/2000/svg" focusable="false" overflow="hidden">
+              <image href="https://www.speculum.pt/page/Site-Speculum/images/logo_speculum_white.png" width="5279" height="1043"/>
+            </svg>
           </div>
         </div>
       </div>
